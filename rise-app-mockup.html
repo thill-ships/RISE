@@ -539,6 +539,30 @@ footer{background:var(--field);border-top:0}
 .calc,.tierrow{grid-template-columns:minmax(0,1fr)}.detail,.pcard{grid-template-columns:minmax(0,1fr)}
 .lane,.lanehd{grid-template-columns:repeat(6,minmax(0,1fr))}.lane .who{grid-column:1/-1}.lanehd div:first-child{display:none}.lanehd .l{display:none}.lanehd .s{display:inline}.crit{grid-template-columns:repeat(2,minmax(0,1fr))}.chips,.chips.o{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-img{overflow-x:auto}.hero-img img{width:720px;max-width:none}.smeta,.size3,.mnum,.sdl{grid-template-columns:minmax(0,1fr)}.ibr{grid-template-columns:minmax(0,1fr);gap:6px}.ibr .zchip,.ibr .tag{justify-self:start}.mz small{display:none}.mz{padding:5px 6px}.mz b{font-size:13px}.mxp{aspect-ratio:4/3}.mbox{font-size:14px;padding:8px}.devm div{font-size:12px}.sqh{grid-template-columns:34px minmax(0,1fr)}.sqh .spill{grid-column:2;justify-self:start}section.on .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;gap:10px;align-items:center;justify-content:space-between;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bar);color:#fff;font-weight:800}.mbar a{color:#fff;font-size:14px}section[data-tab=evaluate].on .band{padding-bottom:90px}.ldet{grid-template-columns:minmax(0,1fr)}.stages{grid-template-columns:minmax(0,1fr)}.sdet{grid-template-columns:minmax(0,1fr);order:var(--o)}.checks,.grid3f{grid-template-columns:minmax(0,1fr)}.ladder li{grid-template-columns:44px minmax(0,1fr)}.ladder li span{grid-column:2}.rsec dl{grid-template-columns:minmax(0,1fr);gap:2px}.rsec dd{margin-bottom:8px}.steps li em{display:none}}
 @media(prefers-reduced-motion:no-preference){.st .pt,.run{transition:transform .2s}.st:hover .pt{transform:translateY(-3px)}.lane:hover .run{transform:translateX(-50%) scale(1.15)}}
+/* SCOPE / READY */
+.ltr{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:7px;background:var(--crim);color:#fff;font-weight:900;font-size:16px;margin-right:10px;vertical-align:-3px;flex:none}
+.thr td small{display:block;font-weight:600;color:var(--mute);margin:2px 0 0 38px}
+.thr td:nth-child(2){background:var(--tint);font-weight:700}.thr td:last-child{background:none;font-weight:500}
+.rdy li b{display:flex;align-items:center}
+.ghint{margin:-4px 0 12px;color:var(--char);font-size:15px}
+.sgrp span b{margin-left:6px;padding:2px 9px;border-radius:99px;font-size:13px}
+.sgrp b.ok{background:var(--char);color:var(--bg)}.sgrp b.no{background:var(--crim);color:#fff}
+.sqh p b{color:var(--ink)}
+.seg3 input[value=close]:checked+span{background:var(--tealr);color:var(--ink)}
+.seg3 input[value=unk]:checked+span{background:var(--tint);color:var(--ink)}
+.sq.k-close{border-left-color:var(--tealr)}.sq.k-close .sqh>em{background:var(--tealr);color:var(--ink)}
+.sq.k-unk{border-left-color:color-mix(in srgb,var(--char) 40%,var(--bg))}
+.spill.k-close{background:var(--tealr);border-color:var(--tealr);color:var(--ink)}
+.spill.k-unk{border-style:dashed;border-color:var(--char);color:var(--char)}
+.pbar i.k-close{background:var(--tealr)}
+.pbar i.k-unk{background:repeating-linear-gradient(45deg,var(--char) 0 3px,transparent 3px 6px)}
+.scorebox{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 12px}
+.scorebox div{background:var(--field);border-radius:10px;padding:8px 12px}
+.scorebox span{display:block;font-size:13px;font-weight:800;color:var(--mute)}
+.scorebox b{font-size:28px;font-weight:900}.scorebox b small{font-size:15px;color:var(--mute)}
+.scorebox em{display:block;font-style:normal;font-size:13px;color:var(--mute)}
+.ibr .scs{display:block;color:var(--char)}
+.mrow h3 small{margin-left:38px}
 </style>
 </head>
 <body>
@@ -581,7 +605,6 @@ footer{background:var(--field);border-top:0}
 <section data-tab="about">
  <div class="band hero"><div class="wrap">
   <h1 class="full">Review of Investments and Strategic Expenditures</h1>
-  <p class="lead">RISE is U of U Health's single front door for new strategic investments in clinical care, research and education. It takes ideas big enough to matter and ready enough to study, then develops the strongest until SLT and EMC can decide. Every idea gets a clear owner and a clear answer.</p>
   <div class="ctas"><a class="btn" href="#submit">Submit a proposal</a><a class="btn ghost" href="#flow">See how review works</a></div>
  </div></div>
 
@@ -591,7 +614,7 @@ footer{background:var(--field);border-top:0}
   <div class="glbl">About RISE</div>
   <div class="faqgrp">
    <details class="faq"><summary>What proposals does RISE review?</summary><div class="ans">
-    <p>Ideas big enough to matter and ready enough to study. Every other part of the map already has an owner.</p>
+    <p>Ideas with enough SCOPE to matter that are READY enough to study. Every other part of the map already has an owner.</p>
     <div id="faq-mx"></div>
     <div class="lbl">In any mission</div>
     <div class="chips">
@@ -646,35 +669,29 @@ footer{background:var(--field);border-top:0}
   <div class="glbl">For requesters</div>
   <div class="faqgrp">
    <details class="faq"><summary>Does my request need to go through RISE?</summary><div class="ans">
-    <p>It comes to RISE when it clears two bars and has a clear owner:</p>
+    <p>It comes to RISE when it clears both tests:</p>
     <ul class="checks">
-     <li><svg class="ico"><use href="#i-check"/></svg>Bar 1, big enough: reaches the RISE level on at least one of six size measures</li>
-     <li><svg class="ico"><use href="#i-check"/></svg>Bar 2, ready enough: you can name the location, workforce, target market, rough cost and timing</li>
-     <li><svg class="ico"><use href="#i-check"/></svg>A clear owner: an executive sponsor and a day-to-day contact</li>
+     <li><svg class="ico"><use href="#i-check"/></svg>SCOPE, big enough: clearly meets at least 3 of 5 (Strategic, Capital, Organizational, People, Eminence)</li>
+     <li><svg class="ico"><use href="#i-check"/></svg>READY, ready enough: a preliminary answer on all 5 (Responsibility, Evidence, Assets, Delivery, Yield)</li>
+     <li><svg class="ico"><use href="#i-check"/></svg>It is more than a stand-alone capital purchase or a single position</li>
     </ul>
     <p>Not sure? Submit it anyway. RISE will tell you whether it fits here or who is best placed to take it forward.</p>
    </div></details>
 
    <details class="faq"><summary>How does RISE decide if an idea is big enough?</summary><div class="ans">
-    <p>Six measures, each answered on the form with a number or a choice. An idea is big enough when any one of them reaches the level in the last column, so a big idea can’t hide behind small numbers elsewhere.</p>
-    <div class="scroll"><table class="thr"><thead><tr><th>Measure</th><th>The question</th><th>Big enough for RISE</th></tr></thead><tbody id="thr-body"></tbody></table></div>
-    <p class="note"><span class="tag open">Illustrative</span> Starting numbers for discussion, not final limits.</p>
+    <p>SCOPE looks at five dimensions of impact. An idea is big enough for RISE when it clearly meets at least three of them.</p>
+    <div class="scroll"><table class="thr"><thead><tr><th>Dimension</th><th>Candidate hurdle</th><th>Why</th></tr></thead><tbody id="thr-body"></tbody></table></div>
+    <p class="note"><span class="tag open">Strategy’s proposal</span> Candidate hurdles for discussion, not final limits.</p>
    </div></details>
 
    <details class="faq"><summary>What if my idea isn’t ready yet?</summary><div class="ans">
-    <p>Readiness is about whether you can answer the hard questions, not how good the idea sounds. Ideas below “Scoped” go back to the owner with a list of what’s missing, and are welcome to come back.</p>
-    <ol class="ladder ladder2">
-     <li><b>Shower thought</b><span>The idea only</span></li>
-     <li><b>Framed</b><span>An owner, the problem, and who it serves</span></li>
-     <li><b>Scoped</b><span>Location, workforce, target market, rough cost and revenue, timing. <em>Enters RISE at Hurdle 1</em></span></li>
-     <li><b>Modeled</b><span>Sponsor endorsement, a 5-year model, risks and alternatives. <em>Hurdle 2</em></span></li>
-     <li><b>Fully baked</b><span>Studied by every seat and ranked. <em>Hurdle 3, then SLT and EMC</em></span></li>
-    </ol>
+    <p>READY is about whether you can answer the hard questions, not how good the idea sounds. RISE needs a preliminary answer on all five, not a full business plan. If any are missing, the idea goes back to you with guidance on what’s missing, and you are welcome to come back.</p>
+    <ol class="ladder ladder2 rdy" id="rdy-list"></ol>
    </div></details>
 
    <details class="faq"><summary>What do I need to submit?</summary><div class="ans">
     <p>One short form. You write a full pitch only if RISE agrees to study it.</p>
-    <div class="pills"><span class="pill">Owner and day-to-day contact</span><span class="pill">The problem and who it serves</span><span class="pill">Six size measures</span><span class="pill">Location</span><span class="pill">Workforce plan</span><span class="pill">Target market</span><span class="pill">Rough cost and revenue</span><span class="pill">Timing</span></div>
+    <div class="pills"><span class="pill">Project owner and executive sponsor</span><span class="pill">The problem and who it serves</span><span class="pill">Five SCOPE questions</span><span class="pill">Evidence of need</span><span class="pill">Location and infrastructure</span><span class="pill">Service model and staffing</span><span class="pill">Rough costs and benefits</span></div>
     <a class="more" href="#submit">Start a proposal →</a>
    </div></details>
 
@@ -749,11 +766,12 @@ footer{background:var(--field);border-top:0}
   <ol class="steps" id="steps"></ol>
   <form id="pform" novalidate>
    <fieldset class="step" data-s="0"><legend>Who owns it</legend>
+    <p class="hint">This is the Responsibility part of READY: who is accountable for moving the idea forward.</p>
     <div class="fld"><label for="f-name">Your name <i>*</i></label><input type="text" id="f-name" name="name" required autocomplete="name"><p class="err"></p></div>
     <div class="fld"><label for="f-email">Email <i>*</i></label><input type="email" id="f-email" name="email" required autocomplete="email" placeholder="name@hsc.utah.edu"><p class="err"></p></div>
     <div class="fld"><label for="f-role">Title or role</label><input type="text" id="f-role" name="role" autocomplete="organization-title"></div>
+    <div class="fld"><label for="f-owner">Project owner</label><p class="hint">The person who will lead it day to day. Leave blank if it’s you.</p><input type="text" id="f-owner" name="owner"></div>
     <div class="fld"><label for="f-sponsor">Executive sponsor <i>*</i></label><p class="hint">The leader accountable for this idea.</p><input type="text" id="f-sponsor" name="sponsor" required><p class="err"></p></div>
-    <div class="fld"><label for="f-contact">Day-to-day contact</label><p class="hint">Leave blank if it’s you.</p><input type="text" id="f-contact" name="contact"></div>
    </fieldset>
 
    <fieldset class="step" data-s="1" hidden><legend>The idea</legend>
@@ -769,26 +787,20 @@ footer{background:var(--field);border-top:0}
       <label class="opt"><input type="checkbox" name="mission" value="Operations"><span>Operations</span></label>
      </div><p class="err"></p></div>
     <div class="fld"><label for="f-problem">What problem does it solve, and who does it serve? <i>*</i></label><p class="hint">Two or three sentences.</p><textarea id="f-problem" name="problem" required maxlength="800"></textarea><p class="count" data-for="f-problem"></p><p class="err"></p></div>
-    <div class="fld"><label for="f-priority">Which system priority does it support?</label><input type="text" id="f-priority" name="priority"></div>
+    <div class="fld"><label for="f-timing">Timing</label><p class="hint">When would it need to start? Any deadline, recruitment window or funding that won’t wait?</p><input type="text" id="f-timing" name="timing"></div>
    </fieldset>
 
-   <fieldset class="step" data-s="2" hidden><legend>How big is it?</legend>
-    <p class="hint">Six quick questions. Pick the option that fits best, and add a line on how you know.</p>
-    <div id="mrows"></div>
+   <fieldset class="step" data-s="2" hidden><legend>SCOPE: how big is it?</legend>
+    <p class="hint">Five questions about the size of the idea. Rough numbers are fine. Pick the closest answer and add a line on how you know.</p>
+    <div id="scrows"></div>
    </fieldset>
 
-   <fieldset class="step" data-s="3" hidden><legend>How ready is it?</legend>
-    <p class="hint">Readiness is about the questions you can answer, not how good the idea sounds. Leave a field blank if you don’t know yet.</p>
-    <div class="fld"><label for="f-loc">Location</label><p class="hint">Where would it happen?</p><input type="text" id="f-loc" name="loc"></div>
-    <div class="fld"><label for="f-work">Workforce plan</label><p class="hint">Who would staff it, and are they new hires or existing staff?</p><textarea id="f-work" name="work" maxlength="600"></textarea></div>
-    <div class="fld"><label for="f-market">Target market and demand</label><p class="hint">Who it serves, and evidence there is demand.</p><textarea id="f-market" name="market" maxlength="600"></textarea></div>
-    <div class="fld"><label for="f-timing">Timing</label><p class="hint">When would it start? Any deadline, recruitment window, or funding that won’t wait?</p><input type="text" id="f-timing" name="timing"></div>
+   <fieldset class="step" data-s="3" hidden><legend>READY: how developed is it?</legend>
+    <p class="hint">A preliminary answer on each is enough. You don’t need a full business plan. Leave a field blank if you don’t know yet.</p>
+    <div id="rdrows"></div>
     <div class="opt3h">If you have them already</div>
-    <div class="fld"><span class="q" id="q-model">Is there a 5-year financial model?</span>
-     <div class="opts" role="radiogroup" aria-labelledby="q-model"><label class="opt"><input type="radio" name="model" value="Yes"><span>Yes</span></label><label class="opt"><input type="radio" name="model" value="In progress"><span>In progress</span></label><label class="opt"><input type="radio" name="model" value="No"><span>No</span></label></div></div>
-    <div class="fld"><span class="q" id="q-end">Has your chair, dean or Care Line leader endorsed it?</span>
+    <div class="fld"><span class="q" id="q-end">Has your unit’s leadership (chair, dean or Care Line leader) endorsed it?</span>
      <div class="opts" role="radiogroup" aria-labelledby="q-end"><label class="opt"><input type="radio" name="endorse" value="Yes, endorsed"><span>Yes, endorsed</span></label><label class="opt"><input type="radio" name="endorse" value="In progress"><span>In progress</span></label><label class="opt"><input type="radio" name="endorse" value="Not yet"><span>Not yet</span></label></div></div>
-    <div class="fld"><label for="f-risks">Risks and alternatives</label><textarea id="f-risks" name="risks" maxlength="600"></textarea></div>
     <div class="fld"><span class="q">Attachments</span><p class="hint">Business plans, slides, budgets or letters of support.</p>
      <label class="dropz" id="dropz" for="f-files"><svg class="ico" style="width:34px;height:34px;color:var(--crim)"><use href="#i-up"/></svg><b>Drag files here or browse</b><small class="mute">PDF, Word, Excel or PowerPoint</small></label>
      <input type="file" id="f-files" multiple class="vh">
@@ -828,7 +840,7 @@ footer{background:var(--field);border-top:0}
 <section data-tab="evaluate">
  <div class="band"><div class="wrap">
   <h1>Project Submission Evaluation</h1>
-  <p class="sub">Pick a submission and score it against both bars and the owner test. Answers from the submission are already filled in, so you confirm them and add evidence.</p>
+  <p class="sub">Hurdle 1: pick a submission and check it against SCOPE (3 of 5) and READY (5 of 5). Answers from the submission are already filled in, so you confirm them and add evidence.</p>
   <div class="inbox" id="inbox"></div>
   <div class="evhd" id="evhd"></div>
   <div class="scr">
@@ -838,6 +850,7 @@ footer{background:var(--field);border-top:0}
      <div class="fld"><label for="s-req">Requester</label><input type="text" id="s-req" data-m="req"></div>
      <div class="fld"><label for="s-recv">Submitted</label><input type="date" id="s-recv" data-m="recv"></div>
      <div class="fld"><label for="s-rev">Reviewer</label><input type="text" id="s-rev" data-m="rev"></div>
+     <div class="fld"><label for="s-bud">Fits an existing budget?</label><select id="s-bud" data-m="bud"><option value="">Unknown</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
     </div>
     <div id="sqs"></div>
    </div>
@@ -851,45 +864,70 @@ footer{background:var(--field);border-top:0}
 <footer><div class="wrap">Mock-up · content from Jason's RISE working deck, roster as of Nov 20, 2026 · thresholds and weights are drafts</div></footer>
 
 <script>
-const MC=[
- {id:'cost',n:'Total cost',q:'What will it cost to start, and to run for five years?',c:['Within an existing budget or authority','Under $1M, no new site','$1M or more, or any new site']},
- {id:'rev',n:'Revenue or margin',q:'What will it earn or protect over five years?',c:['Under $500K','$500K to $2M','Over $2M']},
- {id:'reach',n:'Reach',q:'How many patients, learners or researchers does it touch?',c:['One unit or clinic','One department','Several departments or a new population']},
- {id:'lines',n:'Service lines and missions',q:'How many service lines or missions does it cross?',c:['One service line','One line, cross-functional','Two or more service lines or missions']},
- {id:'outc',n:'Population outcomes',q:'Does it measurably change access or health for a population?',c:['No measurable change','A local quality metric moves','Measurable access or health gain']},
- {id:'undo',n:'Reversibility',q:'How hard is it to undo once it starts?',c:['Easy to stop','Stoppable within a year','Locks in a lease, capital or hires']}
+// Thresholds and labels live here so they can move to config later. All are drafts.
+const CFG={scopeNeed:3,readyNeed:5,closeAt:.75,slaDays:5};
+const SC=[
+ {id:'strat',L:'S',n:'Strategic',sub:'Strategic priorities or market position',bar:'Advances 3 or more strategy pillars',why:'Advances system priorities and competitive advantage',q:'How many of the system’s strategy pillars does it clearly advance?',c:['One or none','Two','Three or more'],met:2,eph:'Name the pillars it advances'},
+ {id:'cap',L:'C',n:'Capital',sub:'Initial financial investment',bar:'More than $3M',why:'The average approved new budget initiative in 2025 was $2.5M',q:'What is the initial investment?',hint:'Capital plus one-time start-up costs.',thr:3e6,money:1,eph:'Where the estimate came from, such as a quote or your finance partner'},
+ {id:'org',L:'O',n:'Organizational',sub:'Service or care lines involved',bar:'Involves more than 1.5 service or care lines',why:'Reaches beyond the operating or budget scope of a single department',q:'How many service lines or care lines does it involve?',c:['One service or care line','One, with real support from a second','Two or more service or care lines'],met:2,close:1,eph:'Which service or care lines are involved'},
+ {id:'ppl',L:'P',n:'People',sub:'Patients or lives affected',bar:'More than 2,000 people',why:'The system needs to add roughly 24,000 committed patients a year',q:'About how many patients or people would it reach each year?',thr:2000,unit:'people a year',eph:'Where the number comes from, such as referral or visit counts'},
+ {id:'emi',L:'E',n:'Eminence',sub:'Reputation and societal contribution',bar:'Compelling regional or national impact',why:'Raises our standing through national recognition, scientific distinction or community benefit',q:'How far would its impact reach?',c:['Mostly inside U of U Health','Local or community benefit','Regional or national impact'],met:2,eph:'The recognition, scientific distinction or community benefit it would bring'}
 ];
-
-const SUBKEY='rise-submissions',EVKEY='rise-evals';
+const RD=[
+ {id:'resp',L:'R',n:'Responsibility',sub:'Ownership and accountability',bar:'Identified project owner and executive sponsor',why:'Establishes who is accountable for advancing the proposal',look:'Look for: a named project owner and executive sponsor'},
+ {id:'evid',L:'E',n:'Evidence',sub:'Market demand and demonstrated need',bar:'Preliminary evidence of unmet need or opportunity',why:'Validates the opportunity beyond internal interest',q:'What evidence shows an unmet need or opportunity?',hint:'Volumes, wait times, referrals leaving the system, market data, or a named population.',look:'Look for: volumes, referrals, wait times or market data, not just internal interest'},
+ {id:'asset',L:'A',n:'Assets',sub:'Space, infrastructure and technology',bar:'Identified location and preliminary infrastructure requirements',why:'Establishes the physical and technical resources required',q:'Where would it happen, and what space, infrastructure or technology does it need?',hint:'A named site or building, plus build-out, equipment or IT.',look:'Look for: a named site and a first list of space, equipment and IT needs'},
+ {id:'deliv',L:'D',n:'Delivery',sub:'Operating model and workforce',bar:'Defined service model and preliminary staffing requirements',why:'Shows how the investment would operate',q:'How would it operate, and who would staff it?',hint:'The service model, plus roles, rough counts, and whether they are new hires or existing staff.',look:'Look for: how it runs, plus roles, counts and new versus existing staff'},
+ {id:'yield',L:'Y',n:'Yield',sub:'Expected financial and nonfinancial value',bar:'Preliminary estimates of costs, benefits and outcomes',why:'Establishes what the institution stands to gain',q:'What would it cost to run, and what would the institution gain?',look:'Look for: rough costs plus revenue, margin or measurable outcomes'}
+];
+const SUBKEY='rise-submissions-v2',EVKEY='rise-evals-v2';
 const loadJ=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v??d}catch(e){return d}};
 const saveJ=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const isoD=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const daysAgo=n=>{const d=new Date();d.setDate(d.getDate()-n);return isoD(d)};
 const mkv=o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[k,Array.isArray(v)?v:[v]]));
+const nm=v=>{const x=parseFloat(String(v||'').replace(/[^0-9.]/g,''));return isNaN(x)?null:x};
+const usd=x=>'$'+Math.round(x).toLocaleString('en-US');
+const g1=(o,k)=>((o[k]||[])[0]||'').trim();
+// Scoring. SCOPE: met = 1 point, close = ½, needs 3 of 5. READY: needs a preliminary answer on all 5.
+const PTS={met:1,close:.5};
+const autoScope=o=>Object.fromEntries(SC.map(s=>{const v=g1(o,'sc-'+s.id);if(v==='')return[s.id,''];
+ if(s.c)return[s.id,+v===s.met?'met':+v===s.close?'close':'not'];const x=nm(v);return[s.id,x===null?'':x>s.thr?'met':x>=s.thr*CFG.closeAt?'close':'not']}));
+const autoReady=o=>({resp:g1(o,'sponsor')&&(g1(o,'owner')||g1(o,'name'))?'met':'',evid:g1(o,'r-evid')?'met':'',asset:g1(o,'r-asset')?'met':'',deliv:g1(o,'r-deliv')?'met':'',yield:(g1(o,'sc-cap')||g1(o,'y-ann'))&&(g1(o,'y-rev')||g1(o,'y-out'))?'met':''});
+const scoreOf=st=>{let pts=0,open=0;SC.forEach(s=>{const v=st[s.id]||'';pts+=PTS[v]||0;if(!v||v==='unk')open++});return{pts,open,blank:SC.filter(s=>!st[s.id]).length}};
+const readyOf=st=>RD.filter(r=>st[r.id]==='met').length;
+const fmtP=x=>String(x);
+const rangeP=s=>s.open?`${fmtP(s.pts)}–${fmtP(s.pts+s.open)}`:fmtP(s.pts);
+const zoneOf=(pts,rdy,bud)=>rdy<CFG.readyNeed?'nr':pts>=CFG.scopeNeed?'rise':bud==='Yes'?'bud':'ops';
+const ZS={bud:'Budget decision',nr:'Needs development',ops:'Operations',rise:'RISE',emc:'SLT/EMC'};
+const scAns=(o,s)=>{const v=g1(o,'sc-'+s.id);if(v==='')return'';if(s.c)return s.c[+v];return s.money?'$'+v:v+' '+s.unit};
+const yieldAns=o=>[g1(o,'y-ann')?`$${g1(o,'y-ann')} a year to run`:'',g1(o,'y-rev')?`$${g1(o,'y-rev')} a year in revenue or margin`:'',g1(o,'y-out')].filter(Boolean).join('. ');
+const rdAns=(o,r)=>r.id==='resp'?[g1(o,'owner')||g1(o,'name')?`Owner: ${g1(o,'owner')||g1(o,'name')}`:'',g1(o,'sponsor')?`Executive sponsor: ${g1(o,'sponsor')}`:''].filter(Boolean).join('. '):r.id==='yield'?yieldAns(o):g1(o,'r-'+r.id);
+const finish=rec=>{rec.sc=autoScope(rec.v);rec.rd=autoReady(rec.v);rec.bud=g1(rec.v,'c-bud');rec.pts=scoreOf(rec.sc).pts;rec.rdy=readyOf(rec.rd);rec.zone=zoneOf(rec.pts,rec.rdy,rec.bud);return rec};
 const SAMPLE_SUBS=[
- {id:'sample-sleep',sample:1,at:daysAgo(0),zone:'rise',dev:2,files:['Sleep lab pitch.pdf'],r:{cost:2,rev:1,reach:2,lines:1,outc:null,undo:2,tot:3650000,one:400000,ann:650000},
-  v:mkv({name:'Alex Rivera',email:'alex.rivera@example.edu',role:'Division administrator',sponsor:'Division chief, Pulmonary',contact:'',org:'University of Utah Hospitals and Clinics',unit:'Pulmonary and sleep medicine',title:'Sleep medicine expansion',mission:['Clinical'],problem:'Patients wait 14 weeks for a sleep study, and about 900 referrals a year leave the system. A sleep lab at a community health center would serve a population with no sleep service nearby.',priority:'Access',loc:'Community health center, second floor suite',work:'Two respiratory therapists shared with Nursing, one sleep tech, 1.5 new provider FTEs',market:'14-week wait for a sleep study; about 900 referrals a year leave the system',timing:'Target start July 2027','c-one':'400,000','c-ann':'650,000','c-site':'No','c-bud':'No','r-rev':'1,500,000','m-reach':'2','m-lines':'1','m-undo':'2','e-cost':'Estimate from the division administrator and our finance partner','e-reach':'About 900 referrals a year leave the system today','e-undo':'Needs a 10-year lease extension and 4.5 new FTEs',model:'In progress',endorse:'Yes, endorsed',risks:''})},
- {id:'sample-sim',sample:1,at:daysAgo(1),zone:'nr',dev:1,files:[],r:{cost:2,rev:0,reach:2,lines:2,outc:null,undo:2,tot:4000000,one:2500000,ann:300000},
-  v:mkv({name:'Morgan Lee',email:'morgan.lee@example.edu',role:'Associate dean',sponsor:'Dean, College of Nursing',contact:'',org:'College of Nursing',unit:'Interprofessional education',title:'Interprofessional simulation center',mission:['Education'],problem:'Nursing, medicine and pharmacy learners train in separate, crowded simulation spaces. A shared center would add capacity and let teams train together.',priority:'Education and workforce',loc:'Health Sciences campus, site to be confirmed',work:'',market:'About 2,400 learners a year across three colleges',timing:'','c-one':'2,500,000','c-ann':'300,000','c-site':'Yes','c-bud':'No','r-rev':'200,000','m-reach':'2','m-lines':'2','m-undo':'2',model:'No',endorse:'In progress',risks:''})},
- {id:'sample-hours',sample:1,at:daysAgo(3),zone:'ops',dev:2,files:[],r:{cost:0,rev:0,reach:0,lines:0,outc:1,undo:0,tot:150000,one:0,ann:30000},
-  v:mkv({name:'Jordan Patel',email:'jordan.patel@example.edu',role:'Clinic manager',sponsor:'Medical director, Dermatology',contact:'',org:'University of Utah Hospitals and Clinics',unit:'Dermatology',title:'Extended evening hours',mission:['Clinical'],problem:'Working patients can’t get daytime appointments. Two evening sessions a week would cut the backlog.',priority:'Access',loc:'Existing dermatology clinic',work:'Existing staff on a rotating schedule',market:'About 300 patients asking for evening slots',timing:'Start in February','c-one':'0','c-ann':'30,000','c-site':'No','c-bud':'Yes','r-rev':'250,000','m-reach':'0','m-lines':'0','m-outc':'1','m-undo':'0',model:'No',endorse:'Yes, endorsed',risks:''})}
-];
+ {id:'sample-sleep',sample:1,at:daysAgo(0),files:['Sleep lab pitch.pdf'],
+  v:mkv({name:'Alex Rivera',email:'alex.rivera@example.edu',role:'Division administrator',owner:'',sponsor:'Division chief, Pulmonary',org:'University of Utah Hospitals and Clinics',unit:'Pulmonary and sleep medicine',title:'Sleep medicine expansion',mission:['Clinical'],problem:'Patients wait 14 weeks for a sleep study, and about 900 referrals a year leave the system. A sleep lab at a community health center would serve a population with no sleep service nearby.',timing:'Target start July 2027',
+   'sc-strat':'2','e-strat':'Access, growth and community health','sc-cap':'3,400,000','e-cap':'Six-bed lab build-out plus equipment, estimated with our finance partner','c-bud':'No','sc-org':'1','e-org':'Pulmonary, with Neurology reading some studies','sc-ppl':'2,600','e-ppl':'About 900 referrals a year leave the system, plus about 1,700 patients now on the wait list','sc-emi':'1',
+   'r-evid':'14-week wait for a sleep study; about 900 referrals a year leave the system','r-asset':'Community health center, second-floor suite. Needs a 10-year lease extension and a sleep lab build-out.','r-deliv':'Open four nights a week. Two respiratory therapists shared with Nursing, one sleep tech, 1.5 new provider FTEs.','y-ann':'650,000','y-rev':'1,100,000','y-out':'Cuts the wait for a sleep study from 14 weeks to about 4',endorse:'Yes, endorsed'})},
+ {id:'sample-sim',sample:1,at:daysAgo(1),files:[],
+  v:mkv({name:'Morgan Lee',email:'morgan.lee@example.edu',role:'Associate dean',owner:'',sponsor:'Dean, College of Nursing',org:'College of Nursing',unit:'Interprofessional education',title:'Interprofessional simulation center',mission:['Education'],problem:'Nursing, medicine and pharmacy learners train in separate, crowded simulation spaces. A shared center would add capacity and let teams train together.',timing:'',
+   'sc-strat':'2','sc-cap':'2,500,000','c-bud':'No','sc-org':'2','e-org':'Nursing, medicine and pharmacy','sc-ppl':'2,400','e-ppl':'About 2,400 learners a year across three colleges','sc-emi':'2','e-emi':'Would be one of few interprofessional simulation centers in the Mountain West',
+   'r-evid':'Current simulation labs are booked about 95% of available hours','r-asset':'Health Sciences campus, site to be confirmed','r-deliv':'','y-ann':'300,000','y-rev':'','y-out':'',endorse:'In progress'})},
+ {id:'sample-hours',sample:1,at:daysAgo(3),files:[],
+  v:mkv({name:'Jordan Patel',email:'jordan.patel@example.edu',role:'Clinic manager',owner:'',sponsor:'Medical director, Dermatology',org:'University of Utah Hospitals and Clinics',unit:'Dermatology',title:'Extended evening hours',mission:['Clinical'],problem:'Working patients can’t get daytime appointments. Two evening sessions a week would cut the backlog.',timing:'Start in February',
+   'sc-strat':'0','sc-cap':'0','c-bud':'Yes','sc-org':'0','sc-ppl':'300','sc-emi':'0',
+   'r-evid':'About 300 patients asking for evening slots','r-asset':'Existing dermatology clinic; no new space or equipment','r-deliv':'Existing staff on a rotating schedule, two evenings a week','y-ann':'30,000','y-rev':'250,000','y-out':'',endorse:'Yes, endorsed'})}
+].map(finish);
 let SUBS=loadJ(SUBKEY,null)||SAMPLE_SUBS;
-const COLN=['Stays with leader','Operations','RISE'];
-const COL=['leader','ops','rise'];
-const ZONE={bud:{l:'Stays with your leader',d:'It fits inside an existing budget or authority, so the leader who owns that budget decides.'},
- nr:{l:'Needs more development',d:'It may be big enough, but a study isn’t worthwhile until the owner can answer the readiness questions.'},
- ops:{l:'Operations',d:'Small and ready: operations can likely act on it without a RISE study.'},
- rise:{l:'A fit for RISE',d:'Big enough to matter and ready enough to study. RISE screens it at Hurdle 1.'},
- emc:{l:'Ready for SLT and EMC',d:'Studied and ranked: SLT recommends and EMC decides.'}};
-const zoneOf=(mag,dev)=>!mag?null:dev<2?'nr':mag==='leader'?'bud':mag==='ops'?'ops':dev>=4?'emc':'rise';
+// The SCOPE × READY matrix. x = SCOPE, y = READY; coordinates in % of the plot.
 const RM=(o={})=>{
- const Z=[['bud',0,30,22,100,'Budget decisions','Budget','Leader with the budget decides'],['nr',0,0,100,30,'Not ready yet','Not ready','Returned with what’s missing'],['ops',22,30,50,100,'Operations','Ops','Small, ready ideas'],['rise',50,30,100,82,'RISE','RISE','Big ideas, developed until ready'],['emc',50,82,100,100,'SLT / EMC','SLT/EMC','SLT recommends, EMC decides']];
- const z=o.mag?zoneOf(o.mag,o.dev||0):null;
- const X={leader:11,ops:36,rise:76},Y=[12,22,45,66,91];
- const dot=o.mag?`<span class="mdot" style="left:${X[o.mag]}%;bottom:${Y[o.dev||0]}%" data-l="${o.label||'This idea'}"></span>`:'';
- return `<div class="mx${o.sm?' sm':''}${z?' has':''}"><span class="axy">Development →</span><div class="mxp">${Z.map(([k,x1,y1,x2,y2,l,ls,d])=>`<div class="mz z-${k}${z===k?' on':''}" style="left:${x1}%;bottom:${y1}%;width:${x2-x1}%;height:${y2-y1}%"><b>${o.sm?ls:l}</b>${o.sm?'':`<small>${d}</small>`}</div>`).join('')}<i class="bar1" title="Bar 1: big enough"></i><i class="bar2" title="Bar 2: ready enough"></i>${dot}</div><span></span><span class="axx"><span>Trivial</span><span>Magnitude →</span><span>Transformational</span></span></div>`};
-const mcol=(name,ci,cur,ro,plain)=>`<div class="mcol">${MC[ci].c.map((t,j)=>ro?`<div class="mbox c${j}${cur===j?' on':''}"><em>${COLN[j]}</em>${t}</div>`:`<label class="mopt"><input type="radio" name="${name}" value="${j}"${cur===j?' checked':''}><span class="mbox ${plain?'plain':'c'+j}">${plain?'':`<em>${COLN[j]}</em>`}${t}</span></label>`).join('')}</div>`;
+ const Z=[['bud',0,30,22,100,'Budget decisions','Budget','Within an existing leader’s budget or authority'],['nr',0,0,100,30,'Needs development','Needs dev.','Returned with guidance on what’s missing'],['ops',22,30,50,100,'Operations','Ops','Handled through existing management'],['rise',50,30,100,82,'RISE','RISE','SCOPE 3 of 5 and READY 5 of 5'],['emc',50,82,100,100,'SLT / EMC','SLT/EMC','SLT recommends, EMC decides']];
+ const has=o.pts!==undefined&&o.pts!==null;
+ const z=has?zoneOf(o.pts,o.rdy||0,o.bud):null;
+ const x=!has?0:o.pts>=CFG.scopeNeed?52+(Math.min(o.pts,5)-CFG.scopeNeed)/(5-CFG.scopeNeed)*40:o.bud==='Yes'?11:36;
+ const y=!has?0:(o.rdy||0)>=CFG.readyNeed?50:6+(o.rdy||0)*5;
+ const dot=has?`<span class="mdot" style="left:${x}%;bottom:${y}%" data-l="${o.label||'This idea'}"></span>`:'';
+ return `<div class="mx${o.sm?' sm':''}${z?' has':''}"><span class="axy">READY →</span><div class="mxp">${Z.map(([k,x1,y1,x2,y2,l,ls,d])=>`<div class="mz z-${k}${z===k?' on':''}" style="left:${x1}%;bottom:${y1}%;width:${x2-x1}%;height:${y2-y1}%"><b>${o.sm?ls:l}</b>${o.sm?'':`<small>${d}</small>`}</div>`).join('')}<i class="bar1" title="SCOPE: 3 of 5"></i><i class="bar2" title="READY: 5 of 5"></i>${dot}</div><span></span><span class="axx"><span>Smaller impact</span><span>SCOPE →</span><span>Larger impact</span></span></div>`};
 
 {
 const ini=n=>n.split(' ').map(w=>w[0]).join('').slice(0,2);
@@ -902,11 +940,11 @@ const flex=['Contracting','Supply chain','Revenue cycle','Legal and compliance',
 document.getElementById('team').innerHTML=team.map(x=>`<div class="tierrow"><h3>${x.t}<small>${x.d}</small></h3><div class="avs">${x.p.map(([n,r])=>`<div class="av ${x.c}${n?'':' open'}"><i>${n?ini(n):'?'}</i>${n||'Open seat'}<small>${r}</small></div>`).join('')}</div></div>`).join('')+`<div class="tierrow"><h3>Flex<small>Called in as needed</small></h3><div class="pills">${flex.map(f=>`<span class="pill">${f}</span>`).join('')}</div></div>`;
 
 const sgs=[
- {id:'h1',c:'',n:1,k:'Hurdle 1',h:'Should RISE study this?',p:'Checked against two bars: big enough and ready enough.',t:'5 business days',in:'The intake form: owner, six size measures and readiness answers',who:'AI-assisted intake and Jason, with the executive sponsors (Grant, Charlton, Erica, Danielle)',no:'Small ideas stay with the leader’s budget or go to operations. Half-baked ideas go back with what’s missing'},
+ {id:'h1',c:'',n:1,k:'Hurdle 1',tag:'Automated',h:'Should RISE study this?',p:'Screened on SCOPE (3 of 5) and READY (5 of 5).',t:'5 business days',in:'A form or chatbot for the needed inputs, built by the Insights Center',who:'The AI + Jason, in discussion with the executive sponsors and support (Grant, Charlton, Erica, Danielle)',no:'Sent to the regular budget or another committee, or returned with the reason and listed in the not-pursued report'},
  {id:'h2',c:'',n:2,k:'Hurdle 2',h:'Does it merit a full study?',p:'The unit’s endorsed full pitch gets a preliminary score.',t:'2–4 weeks',in:'A full pitch, endorsed by the unit’s leadership',who:'The RISE core team, using a preliminary score',no:'Reported to EMC as not worth pursuing, with the reason'},
  {id:'fs',c:'fs',n:0,k:'Full study',h:'Every seat does its analysis',p:'Each RISE seat studies the request with its executive sponsor.',t:'In parallel',in:'The request, its executive sponsor and the data each seat needs',who:'Each seat completes its piece; Jason packages the write-up',no:'',areas:['Market','Financial','Clinical','Academic','Workforce','Technology','Operations','Space']},
  {id:'h3',c:'',n:3,k:'Hurdle 3',h:'Go or no-go?',p:'SLT recommends and EMC decides from a ranked portfolio.',t:'1–3 months',in:'The ranked portfolio and full write-up',who:'SLT recommends; EMC decides',no:'The requester hears the decision and the reason. A deferred request carries to the next cycle'},
- {id:'emc',c:'emc',n:0,k:'EMC',h:'Sees every idea',p:'EMC hears about every idea, including those that stop at a hurdle.',t:'Each cycle',out:[['Ranked portfolio','With the funding line'],['One-page summary','Per request'],['Not-pursued report','Every stop, with a reason'],['Outcomes review','Twice a year vs. targets']]}
+ {id:'emc',c:'emc',n:0,k:'EMC',h:'Sees every idea',p:'EMC gets a short report on every idea that stopped at any hurdle.',t:'Each cycle',out:[['Ranked portfolio','With the funding line'],['One-page summary','Per request'],['Not-pursued report','Every stop, with a reason'],['Outcomes review','Twice a year vs. targets']]}
 ];
 let open=null;
 const stEl=document.getElementById('stages');
@@ -920,9 +958,12 @@ drawStages();
 
 const stages=[['Intake','In'],['Hurdle 1','H1'],['Hurdle 2','H2'],['Full study','Study'],['Hurdle 3','H3'],['EMC decision','EMC']];
 const real=[
- {n:'Bridge Clinic (Idaho)',m:'Clinical',s:3,st:'Re-study, scoping',k:'',what:'Boise specialty clinic with St. Luke’s, built on transplant referrals',where:'EMC declined in August: up to $2.4M capital, about $5.9M over 3 years',next:'Settle scope, then answer EMC’s questions'},
- {n:'Transplant APCs',m:'Clinical',s:3,st:'Scoping',k:'',what:'Advanced practice clinicians for transplant',where:'Assembling staffing, demand and financial baselines',next:'Lock the study question and scope'},
- {n:'PACE clinic',m:'Clinical',s:0,st:'Queued, may wait',k:'q',what:'A PACE clinic, possibly paired with a clinic losing its lease',where:'Behind the two current studies; Grant says later',next:'Strategy decides first, then Finance, space, real estate'}
+ {n:'PACE clinic',m:'Clinical',s:1,st:'Hurdle 1 review',k:'',what:'A PACE clinic, possibly paired with a clinic losing its lease',where:'First pass: SCOPE 2–4 of 5, READY unknown. Borderline fit.',next:'Get cost, volume and scope data to finish the screen'},
+ {n:'Redwood / pop-health consolidation',m:'Clinical',s:1,st:'Hurdle 1 review',k:'',what:'Consolidating population health work, including Redwood',where:'First pass: SCOPE 2–4 of 5, READY partial. Borderline fit.',next:'Fill the READY gaps and confirm cost and scope'},
+ {n:'New downtown building / space use',m:'Operations',s:1,st:'Hurdle 1 review',k:'',what:'How to use space in a new downtown building',where:'First pass: SCOPE 1–4 of 5, READY not yet. Likely not a RISE fit.',next:'Confirm scope, or redirect to the right owner'},
+ {n:'PSN hub',m:'Clinical',s:1,st:'Hurdle 1 review',k:'',what:'A PSN hub floated for RISE',where:'First pass: SCOPE 4–5 of 5, READY unknown. Likely fit.',next:'Confirm the READY answers'},
+ {n:'Bridge Clinic (Idaho)',m:'Clinical',s:2,st:'Sent back for remediation',k:'',what:'Boise specialty clinic with St. Luke’s, built on transplant referrals',where:'SCOPE 5 of 5, READY not yet. EMC declined in August: up to $2.4M capital, about $5.9M over 3 years.',next:'Close the READY gaps and answer EMC’s questions'},
+ {n:'Hepatology APCs',m:'Clinical',s:3,st:'Full study · review fit now',k:'',what:'Advanced practice clinicians for hepatology',where:'In study, but the first pass scores SCOPE 1 of 5 (READY yes). May not belong in RISE.',next:'Review now whether it stays in RISE'},
 ];
 const sample=[
  {n:'Sleep medicine expansion',m:'Clinical',s:1,st:'Pitch in',k:'',x:1,what:'Added sleep lab capacity',where:'Triage answer due in 5 days',next:'Study, route or return'},
@@ -949,7 +990,7 @@ document.getElementById('sample').addEventListener('change',e=>{showS=e.target.c
 drawBoard();
 
 const hc=[
- {n:1,q:'Should RISE study this?',clear:'Clear both bars: big enough on at least one of six measures, and ready enough to study.',bring:'The intake form: owner, six size measures, readiness answers',who:'Jason + executive sponsors',pass:'Both bars cleared, with a clear owner',open:'thresholds, D7, D8',list:['Bar 1: lands in the RISE column on at least one size measure','Bar 2: the owner can name location, workforce, target market, rough cost and timing','A clear owner: executive sponsor and day-to-day contact','Not already under way elsewhere','Not a stand-alone capital or position request']},
+ {n:1,q:'Should RISE study this?',clear:'Score at least 3 of 5 on SCOPE and 5 of 5 on READY.',bring:'The intake form or chatbot: owner, sponsor, SCOPE and READY answers',who:'The AI + Jason, with the executive sponsors (Grant, Charlton, Erica, Danielle)',pass:'SCOPE 3 of 5 and READY 5 of 5',open:'thresholds, D7, D8',list:['SCOPE: clearly meets at least 3 of Strategic, Capital, Organizational, People and Eminence','READY: a preliminary answer on all 5 of Responsibility, Evidence, Assets, Delivery and Yield','Not already under way elsewhere','Not a stand-alone capital or position request']},
  {n:2,q:'Does it merit a full study?',clear:'Earn a strong enough preliminary score on the six criteria.',bring:'An endorsed full pitch: ~8 pages plus a 5-year model',who:'RISE core team',pass:'Score above the pass line',open:'D12',list:['Answers the six criteria in order','Includes a Four-Box business model summary','Endorsed by the unit’s leadership','Scored with the SMO rubric questions and lens anchors','High mission value with weak financials is flagged, not cut']},
  {n:3,q:'Go or no-go?',clear:'Pass the red-flag gates and rank above the funding line.',bring:'The full study, scored and ranked',who:'SLT recommends, EMC decides',pass:'Above the funding line',open:'D5, D12',list:['Red-flag gates stop a fatal problem regardless of score','Then a weighted sum of the six criteria','Mission value and urgency flagged separately','Ranked against the strategic pool, next to must-dos and prior commitments']}
 ];
@@ -967,42 +1008,38 @@ document.getElementById('crit').innerHTML=crit.map((c,i)=>`<div class="cr"><em>$
 
 
 document.getElementById('faq-mx').innerHTML=RM();
-document.getElementById('thr-body').innerHTML=MC.map(m=>`<tr><td>${m.n}</td><td>${m.q}</td><td>${m.c[2]}</td></tr>`).join('');
+document.getElementById('thr-body').innerHTML=SC.map(s=>`<tr><td><span class="ltr" aria-hidden="true">${s.L}</span>${s.n}<small>${s.sub}</small></td><td>${s.bar}</td><td>${s.why}</td></tr>`).join('');
+document.getElementById('rdy-list').innerHTML=RD.map(x=>`<li><b><span class="ltr" aria-hidden="true">${x.L}</span>${x.n}</b><span>${x.bar}. <span class="mute">${x.why}.</span></span></li>`).join('');
 const exp=document.getElementById('expand');
 exp.addEventListener('click',()=>{const all=[...document.querySelectorAll('details.faq')];const open=!all.every(d=>d.open);all.forEach(d=>d.open=open);exp.textContent=open?'Collapse all':'Expand all'});
 
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const form=document.getElementById('pform'),stepsEl=document.getElementById('steps'),fs=[...form.querySelectorAll('fieldset.step')];
-const names=['Owner','The idea','Size','Readiness','Review'];
+const names=['Owner','The idea','SCOPE','READY','Review'];
 const bBack=document.getElementById('back'),bNext=document.getElementById('next'),bSend=document.getElementById('send'),saved=document.getElementById('saved');
 let cur=0,reached=0,files=[];
-const KEY='rise-proposal-draft-v2';
-const nm=v=>{const x=parseFloat(String(v||'').replace(/[^0-9.]/g,''));return isNaN(x)?null:x};
-const usd=x=>'$'+Math.round(x).toLocaleString('en-US');
-const EPH={"cost": "Where the estimate came from, such as a quote or your finance partner", "rev": "How you estimated it", "reach": "Who it touches and roughly how many, such as 900 referrals a year", "lines": "Which service lines or missions it involves", "outc": "What would change, and how you would measure it", "undo": "Any leases, contracts, hires or capital it commits to"};
-// size step rows
-document.getElementById('mrows').innerHTML=MC.map((m,i)=>{
- let inp='';
- if(m.id==='cost')inp=`<div class="mnum"><div><label for="c-one">One-time or capital cost</label><div class="money"><span>$</span><input type="text" inputmode="decimal" id="c-one" name="c-one"></div></div><div><label for="c-ann">Operating cost per year</label><div class="money"><span>$</span><input type="text" inputmode="decimal" id="c-ann" name="c-ann"></div></div></div>
- <div class="mnum"><div><span class="mq">Does it need a new site?</span><div class="opts"><label class="opt"><input type="radio" name="c-site" value="Yes"><span>Yes</span></label><label class="opt"><input type="radio" name="c-site" value="No"><span>No</span></label></div></div><div><span class="mq">Fits an existing budget or signing authority?</span><div class="opts"><label class="opt"><input type="radio" name="c-bud" value="Yes"><span>Yes</span></label><label class="opt"><input type="radio" name="c-bud" value="No"><span>No</span></label></div></div></div><p class="mcalc" id="c-calc"></p>`;
- if(m.id==='rev')inp=`<div class="mnum"><div><label for="r-rev">Revenue or margin over 5 years</label><div class="money"><span>$</span><input type="text" inputmode="decimal" id="r-rev" name="r-rev"></div></div></div>`;
- const choice=!inp;
- return `<div class="mrow" data-m="${m.id}"><h3>${i+1}. ${m.n}<small>${m.q}</small></h3>${inp}${choice?mcol('m-'+m.id,i,null,false,true):''}<label class="mq" for="e-${m.id}">How do you know? <span class="mute" style="font-weight:500">Optional</span></label><textarea id="e-${m.id}" name="e-${m.id}" rows="2" maxlength="400" placeholder="${EPH[m.id]}"></textarea></div>`}).join('');
+const KEY='rise-proposal-draft-v3';
+const ltrH=(x,tag='h3')=>`<${tag}><span class="ltr" aria-hidden="true">${x.L}</span>${x.n}<small>${x.sub}</small></${tag}>`;
+// SCOPE step: one row per dimension. Requesters see questions only, never thresholds or scores.
+document.getElementById('scrows').innerHTML=SC.map(s=>{
+ let inp=s.c?`<span class="mq" id="q-${s.id}">${s.q}</span><div class="mcol" role="radiogroup" aria-labelledby="q-${s.id}">${s.c.map((t,j)=>`<label class="mopt"><input type="radio" name="sc-${s.id}" value="${j}"><span class="mbox plain">${t}</span></label>`).join('')}</div>`
+  :`<div class="mnum"><div><label for="sc-${s.id}">${s.q}</label>${s.hint?`<p class="hint">${s.hint}</p>`:''}${s.money?'<div class="money"><span>$</span>':''}<input type="text" inputmode="decimal" id="sc-${s.id}" name="sc-${s.id}">${s.money?'</div>':''}</div></div>`;
+ if(s.id==='cap')inp+=`<div><span class="mq" id="q-bud">Could it be funded within an existing leader’s budget or signing authority?</span><div class="opts" role="radiogroup" aria-labelledby="q-bud"><label class="opt"><input type="radio" name="c-bud" value="Yes"><span>Yes</span></label><label class="opt"><input type="radio" name="c-bud" value="No"><span>No</span></label><label class="opt"><input type="radio" name="c-bud" value="Not sure"><span>Not sure</span></label></div></div>`;
+ return `<div class="mrow" data-m="${s.id}">${ltrH(s)}${inp}<label class="mq" for="e-${s.id}">How do you know? <span class="mute" style="font-weight:500">Optional</span></label><textarea id="e-${s.id}" name="e-${s.id}" rows="2" maxlength="400" placeholder="${s.eph}"></textarea></div>`}).join('');
+// READY step
+document.getElementById('rdrows').innerHTML=RD.map(r=>{
+ let inp;
+ if(r.id==='resp')inp=`<p class="mcalc" id="r-resp"></p>`;
+ else if(r.id==='yield')inp=`<p class="hint" style="margin:0">${r.q} Rough yearly figures are fine.</p><p class="mcalc" id="y-calc"></p><div class="mnum"><div><label for="y-ann">Operating cost per year</label><div class="money"><span>$</span><input type="text" inputmode="decimal" id="y-ann" name="y-ann"></div></div><div><label for="y-rev">Revenue or margin per year</label><div class="money"><span>$</span><input type="text" inputmode="decimal" id="y-rev" name="y-rev"></div></div></div><label class="mq" for="y-out">Other benefits and outcomes</label><textarea id="y-out" name="y-out" rows="2" maxlength="600" placeholder="Access, quality, research or education gains, and how you would measure them"></textarea>`;
+ else inp=`<label class="mq" for="r-${r.id}">${r.q}</label><p class="hint" style="margin:0">${r.hint}</p><textarea id="r-${r.id}" name="r-${r.id}" rows="3" maxlength="600"></textarea>`;
+ return `<div class="mrow" data-r="${r.id}">${ltrH(r)}${inp}</div>`}).join('');
 const vals=()=>{const fd=new FormData(form);const o={};for(const k of new Set([...fd.keys()]))o[k]=fd.getAll(k).filter(v=>typeof v==='string');return o};
-const g1=(o,k)=>((o[k]||[])[0]||'').trim();
-const magRows=o=>{const one=nm(g1(o,'c-one')),ann=nm(g1(o,'c-ann')),site=g1(o,'c-site'),bud=g1(o,'c-bud');const tot=(one||0)+5*(ann||0);
- let cost=null;if(one!==null||ann!==null||site||bud)cost=(site==='Yes'||tot>=1e6)?2:(bud==='Yes'?0:(one!==null||ann!==null?1:null));
- const rv=nm(g1(o,'r-rev'));const rev=rv===null?null:rv>2e6?2:rv>=5e5?1:0;
- const ch=k=>{const v=g1(o,'m-'+k);return v===''?null:+v};
- return{cost,rev,reach:ch('reach'),lines:ch('lines'),outc:ch('outc'),undo:ch('undo'),tot,one,ann}};
-const magOf=r=>{const v=MC.map(m=>r[m.id]).filter(x=>x!==null&&x!==undefined);return v.length?COL[Math.max(...v)]:null};
-const L2=[['loc','Location'],['work','Workforce plan'],['market','Target market and demand'],['timing','Timing']];
-const devOf=o=>{if(!(g1(o,'name')&&g1(o,'sponsor')&&g1(o,'problem')))return 0;const r=magRows(o);if(L2.some(([k])=>!g1(o,k))||(r.one===null&&r.ann===null))return 1;return(g1(o,'model')==='Yes'&&g1(o,'endorse')==='Yes, endorsed'&&g1(o,'risks'))?3:2};
-const missingOf=o=>{const r=magRows(o);const m=L2.filter(([k])=>!g1(o,k)).map(([,l])=>l);if(r.one===null&&r.ann===null)m.push('Rough cost');return m};
-const DEVN=['Shower thought','Framed','Scoped','Modeled','Fully baked'];
-const updLive=()=>{const o=vals(),r=magRows(o);
- const cc=document.getElementById('c-calc');cc.textContent=(r.one!==null||r.ann!==null)?`Five-year total: ${usd(r.tot)} (one-time plus 5 years of operating)`:'';
- const miss=missingOf(o);document.getElementById('devbar').textContent=miss.length?`Still blank: ${miss.join(', ')}. You can submit without them, but RISE will likely ask.`:'All the readiness questions are answered.'};
+const missingOf=o=>{const a=autoReady(o);return RD.filter(r=>!a[r.id]).map(r=>r.id==='yield'?'Yield (a cost and a benefit)':r.n)};
+const updLive=()=>{const o=vals();
+ const own=g1(o,'owner')||g1(o,'name'),sp=g1(o,'sponsor');
+ document.getElementById('r-resp').innerHTML=`From step 1: owner ${own?esc(own):'<em>not named</em>'}, executive sponsor ${sp?esc(sp):'<em>not named</em>'}. <button type="button" class="link" data-go="0">Edit</button>`;
+ document.getElementById('y-calc').textContent=g1(o,'sc-cap')?`Initial investment from the SCOPE step: $${g1(o,'sc-cap')}`:'';
+ const miss=missingOf(o);document.getElementById('devbar').textContent=miss.length?`Still blank: ${miss.join(', ')}. You can submit without them, but RISE needs all five before it can study the idea.`:'All five READY questions have an answer.'};
 const drawSteps=()=>{stepsEl.innerHTML=names.map((n,i)=>`<li class="${i===cur?'cur':i<=reached?'done':''}" data-i="${i}"${i<=reached&&i!==cur?' role="button" tabindex="0"':''}>Step ${i+1}<em>${n}</em></li>`).join('')};
 const go=i=>{cur=i;reached=Math.max(reached,i);fs.forEach((f,j)=>f.hidden=j!==i);bBack.hidden=i===0;bNext.hidden=i===4;bSend.hidden=i!==4;if(i===4)buildReview();updLive();drawSteps();form.scrollIntoView({block:'start'});scrollBy(0,-130)};
 const setErr=(el,msg)=>{const box=el.closest('.fld')||el.parentElement;const e=box.querySelector('.err');if(e)e.textContent=msg;if(el.matches('input,select,textarea'))el.setAttribute('aria-invalid',msg?'true':'false')};
@@ -1016,7 +1053,8 @@ stepsEl.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(
 stepsEl.addEventListener('keydown',e=>{const li=e.target.closest('li[role=button]');if(li&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(+li.dataset.i)}});
 form.addEventListener('input',e=>{if(e.target.getAttribute('aria-invalid')==='true')setErr(e.target,'');const g=e.target.closest('[data-group]');if(g)g.querySelector('.err').textContent='';updCount();updLive();saveDraft()});
 form.addEventListener('change',()=>{updLive();saveDraft()});
-['c-one','c-ann','r-rev'].forEach(id=>document.getElementById(id).addEventListener('blur',e=>{const x=nm(e.target.value);e.target.value=x===null?'':Math.round(x).toLocaleString('en-US');updLive();saveDraft()}));
+form.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b&&!b.closest('#review'))go(+b.dataset.go)});
+['sc-cap','sc-ppl','y-ann','y-rev'].forEach(id=>document.getElementById(id).addEventListener('blur',e=>{const x=nm(e.target.value);e.target.value=x===null?'':Math.round(x).toLocaleString('en-US');updLive();saveDraft()}));
 const updCount=()=>document.querySelectorAll('.count').forEach(c=>{const t=document.getElementById(c.dataset.for);c.textContent=`${t.value.length} / ${t.maxLength}`});
 const saveDraft=()=>{try{localStorage.setItem(KEY,JSON.stringify(vals()));saved.textContent='Draft saved on this device'}catch(e){}};
 const loadDraft=()=>{try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(!o)return;Object.entries(o).forEach(([k,arr])=>{form.querySelectorAll(`[name="${k}"]`).forEach(el=>{if(el.type==='checkbox'||el.type==='radio')el.checked=arr.includes(el.value);else if(el.type!=='file')el.value=arr[0]||''})});saved.textContent='Draft restored'}catch(e){}};
@@ -1030,84 +1068,65 @@ fl.addEventListener('click',e=>{const b=e.target.closest('.x');if(b){files.splic
 ['dragleave','drop'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.remove('over')}));
 dz.addEventListener('drop',e=>{if(e.dataTransfer?.files?.length)addFiles(e.dataTransfer.files)});
 const rows=[
- [0,[['Name','name'],['Email','email'],['Title or role','role'],['Executive sponsor','sponsor'],['Day-to-day contact','contact']]],
- [1,[['Organization','org'],['Department or program','unit'],['Name of the idea','title'],['Mission','mission'],['Problem and who it serves','problem'],['System priority','priority']]],
- [3,[['Location','loc'],['Workforce plan','work'],['Target market and demand','market'],['Timing','timing'],['5-year model','model'],['Endorsement','endorse'],['Risks and alternatives','risks']]]
+ [0,[['Name','name'],['Email','email'],['Title or role','role'],['Project owner','owner'],['Executive sponsor','sponsor']]],
+ [1,[['Organization','org'],['Department or program','unit'],['Name of the idea','title'],['Mission','mission'],['Problem and who it serves','problem'],['Timing','timing']]]
 ];
-const buildReview=()=>{const o=vals(),r=magRows(o),miss=missingOf(o);
- document.getElementById('rv-miss').innerHTML=miss.length?`<div class="rsec" style="background:var(--teal)"><h3>Still blank</h3><p style="margin-top:6px">${esc(miss.join(', '))}. You can submit now, but RISE will likely ask for these.</p></div>`:'';
- const ans=(m,i)=>{if(m.id==='cost')return [r.one!==null?usd(r.one)+' one-time':'',r.ann!==null?usd(r.ann)+' a year':'',g1(o,'c-site')?'new site: '+g1(o,'c-site').toLowerCase():'',g1(o,'c-bud')?'fits existing budget: '+g1(o,'c-bud').toLowerCase():''].filter(Boolean).join(', ');if(m.id==='rev')return g1(o,'r-rev')?'$'+g1(o,'r-rev')+' over 5 years':'';const v=g1(o,'m-'+m.id);return v===''?'':m.c[+v]};
- const size=`<div class="rsec"><h3>Size<button type="button" class="link" data-go="2">Edit</button></h3><dl>${MC.map((m,i)=>{const a=ans(m,i),e=g1(o,'e-'+m.id);return `<dt>${m.n}</dt><dd class="${a?'':'none'}">${a?esc(a):'Not provided'}${e?`\n<span class="mute">${esc(e)}</span>`:''}</dd>`}).join('')}</dl></div>`;
- const sec=([si,list])=>`<div class="rsec"><h3>${names[si]}<button type="button" class="link" data-go="${si}">Edit</button></h3><dl>${list.map(([l,k])=>{const v=(o[k]||[]).join(', ');return `<dt>${l}</dt><dd class="${v?'':'none'}">${v?esc(v):'Not provided'}</dd>`}).join('')}${si===3?`<dt>Attachments</dt><dd class="${files.length?'':'none'}">${files.length?files.map(f=>esc(f.name)).join('\n'):'None'}</dd>`:''}</dl></div>`;
- document.getElementById('review').innerHTML=sec(rows[0])+sec(rows[1])+size+sec(rows[2])};
+const dd=(l,a,e)=>`<dt>${l}</dt><dd class="${a?'':'none'}">${a?esc(a):'Not provided'}${e?`\n<span class="mute">${esc(e)}</span>`:''}</dd>`;
+const buildReview=()=>{const o=vals(),miss=missingOf(o);
+ document.getElementById('rv-miss').innerHTML=miss.length?`<div class="rsec" style="background:var(--teal)"><h3>Still blank</h3><p style="margin-top:6px">${esc(miss.join(', '))}. You can submit now, but RISE will ask for these before it can study the idea.</p></div>`:'';
+ const sec=([si,list])=>`<div class="rsec"><h3>${names[si]}<button type="button" class="link" data-go="${si}">Edit</button></h3><dl>${list.map(([l,k])=>dd(l,(o[k]||[]).join(', '))).join('')}</dl></div>`;
+ const scope=`<div class="rsec"><h3>SCOPE<button type="button" class="link" data-go="2">Edit</button></h3><dl>${SC.map(s=>dd(s.n,scAns(o,s)+(s.id==='cap'&&g1(o,'c-bud')?`; fits an existing budget: ${g1(o,'c-bud').toLowerCase()}`:''),g1(o,'e-'+s.id))).join('')}</dl></div>`;
+ const ready=`<div class="rsec"><h3>READY<button type="button" class="link" data-go="3">Edit</button></h3><dl>${RD.map(r=>dd(r.n,rdAns(o,r))).join('')}${dd('Endorsement',g1(o,'endorse'))}<dt>Attachments</dt><dd class="${files.length?'':'none'}">${files.length?files.map(f=>esc(f.name)).join('\n'):'None'}</dd></dl></div>`;
+ document.getElementById('review').innerHTML=sec(rows[0])+sec(rows[1])+scope+ready};
 document.getElementById('review').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)});
 const ack=document.getElementById('f-ack');
 ack.addEventListener('change',()=>{document.getElementById('ack-err').textContent=''});
 form.addEventListener('submit',e=>{e.preventDefault();if(!ack.checked){document.getElementById('ack-err').textContent='Please confirm before submitting.';ack.focus();return}
  const o=vals();document.getElementById('done-h').textContent=`Thanks, ${g1(o,'name').split(' ')[0]||'there'}. Your proposal is in.`;
  document.getElementById('done-p').textContent=`“${g1(o,'title')}” is in the RISE queue. We will reply to ${g1(o,'email')}.`;
- const rr=magRows(o),mg=magOf(rr),dv=devOf(o);const rec={id:'S'+Date.now(),at:isoD(new Date()),v:o,r:rr,dev:dv,zone:mg?zoneOf(mg,dv):null,files:files.map(f=>f.name)};SUBS.unshift(rec);saveJ(SUBKEY,SUBS);dispatchEvent(new CustomEvent('rise-sub',{detail:rec.id}));
+ const rec=finish({id:'S'+Date.now(),at:isoD(new Date()),v:o,files:files.map(f=>f.name)});SUBS.unshift(rec);saveJ(SUBKEY,SUBS);dispatchEvent(new CustomEvent('rise-sub',{detail:rec.id}));
  form.hidden=true;stepsEl.hidden=true;document.getElementById('done').hidden=false;try{localStorage.removeItem(KEY)}catch(err){}});
 document.getElementById('again').addEventListener('click',()=>{form.reset();files=[];drawFiles();reached=0;form.hidden=false;stepsEl.hidden=false;document.getElementById('done').hidden=true;form.querySelectorAll('[aria-invalid]').forEach(el=>el.removeAttribute('aria-invalid'));saved.textContent='';go(0)});
 loadDraft();updCount();updLive();fs.forEach((f,j)=>f.hidden=j!==0);bBack.hidden=true;bSend.hidden=true;drawSteps();
 
 {
-const DV=[
- {id:'loc',q:'Location',ask:'Can the owner name where it would happen?',look:'Look for: a named site or building, not “somewhere in the valley”'},
- {id:'work',q:'Workforce',ask:'Is there a plan for who staffs it?',look:'Look for: roles, counts, and whether they are new hires or existing staff'},
- {id:'market',q:'Target market',ask:'Is there evidence of demand?',look:'Look for: volumes, referrals, wait times, or a named population'},
- {id:'money',q:'Rough cost and revenue',ask:'Are there order-of-magnitude numbers?',look:'Look for: one-time, annual operating, and expected revenue or margin'},
- {id:'timing',q:'Timing',ask:'Is there a start date or a reason it can’t wait?',look:'Look for: a target start, deadline, or recruitment window'}
-];
 const FT=[
- {id:'owner',q:'Clear owner',ask:'Is there an executive sponsor and a day-to-day contact?',look:'Look for: both names on the submission'},
- {id:'dup',q:'Not already under way',ask:'Does it avoid duplicating a study, program or request in progress?',look:'Look for: the RISE pipeline, Care Line plans, and other committees’ dockets'},
- {id:'route',q:'Belongs with RISE',ask:'Is it more than a stand-alone capital purchase or a single position?',look:'Look for: staffing, space and operating changes beyond one purchase or hire'}
+ {id:'dup',n:'Not already under way',ask:'Does it avoid duplicating a study, program or request in progress?',look:'Look for: the RISE pipeline, Care Line plans, and other committees’ dockets'},
+ {id:'route',n:'Belongs with RISE',ask:'Is it more than a stand-alone capital purchase or a single position?',look:'Look for: staffing, space and operating changes beyond one purchase or hire'}
 ];
-const SL=[['Submitted by','name'],['Email','email'],['Title or role','role'],['Executive sponsor','sponsor'],['Day-to-day contact','contact'],['Organization','org'],['Department or program','unit'],['Mission','mission'],['Problem and who it serves','problem'],['System priority','priority'],['Location','loc'],['Workforce plan','work'],['Target market and demand','market'],['Timing','timing'],['5-year model','model'],['Endorsement','endorse'],['Risks and alternatives','risks']];
-const ZS={bud:'Leader’s budget',nr:'Not ready',ops:'Operations',rise:'RISE',emc:'SLT/EMC'};
+const SL=[['Submitted by','name'],['Email','email'],['Title or role','role'],['Project owner','owner'],['Executive sponsor','sponsor'],['Organization','org'],['Department or program','unit'],['Mission','mission'],['Problem and who it serves','problem'],['Timing','timing'],['Fits an existing budget','c-bud'],['Endorsement','endorse']];
 const today=new Date();
-const usd=x=>'$'+Math.round(x).toLocaleString('en-US');
-const g=(rec,k)=>((rec.v[k]||[])[0]||'').trim();
-const blank=()=>({sub:null,meta:{name:'',req:'',recv:isoD(today),rev:''},mag:{},st:{},ev:{},pre:{}});
-const fromSub=rec=>{const r=rec.r;const T={sub:rec.id,meta:{name:g(rec,'title'),req:[g(rec,'name'),g(rec,'unit')].filter(Boolean).join(', '),recv:rec.at,rev:''},mag:{},st:{},ev:{},pre:{}};
- MC.forEach(m=>{if(r[m.id]!==null&&r[m.id]!==undefined){T.mag[m.id]=r[m.id];T.pre[m.id]=1}});
- const costTxt=(r.one!==null||r.ann!==null)?`${r.one!==null?usd(r.one)+' one-time':''}${r.one!==null&&r.ann!==null?' plus ':''}${r.ann!==null?usd(r.ann)+' a year':''}, about ${usd(r.tot)} over five years.`:'';
- if(T.pre.cost)T.ev.cost=[costTxt,g(rec,'c-site')?`New site: ${g(rec,'c-site')}.`:'',g(rec,'c-bud')?`Fits an existing budget or authority: ${g(rec,'c-bud')}.`:''].filter(Boolean).join(' ');
- if(T.pre.rev)T.ev.rev=`$${g(rec,'r-rev')} over five years, per the requester.`;
- ['reach','lines','outc','undo'].forEach(k=>{if(T.pre[k]){const i=MC.findIndex(m=>m.id===k);T.ev[k]=`Requester chose: ${MC[i].c[T.mag[k]].toLowerCase()}.`}});
- MC.forEach(m=>{const e=g(rec,'e-'+m.id);if(e)T.ev[m.id]=((T.ev[m.id]||'')+' Requester: '+e).trim()});
- const dv={loc:g(rec,'loc'),work:g(rec,'work'),market:g(rec,'market'),money:(costTxt+(g(rec,'r-rev')?` Revenue or margin: $${g(rec,'r-rev')} over five years.`:'')).trim(),timing:g(rec,'timing')};
- Object.entries(dv).forEach(([k,v])=>{T.pre[k]=1;if(v)T.ev[k]=v;else{T.st[k]='not';T.ev[k]='Not provided in the submission.'}});
- const sp=g(rec,'sponsor');T.pre.owner=1;T.ev.owner=sp?`Sponsor: ${sp}. Contact: ${g(rec,'contact')||g(rec,'name')}.`:'No executive sponsor named.';if(!sp)T.st.owner='not';
+const g=(rec,k)=>g1(rec.v,k);
+const blank=()=>({sub:null,meta:{name:'',req:'',recv:isoD(today),rev:'',bud:''},st:{},ev:{},pre:{}});
+// Prefill a worksheet from a submission. SCOPE comes in scored from the requester's answers; READY comes in with
+// the requester's words as evidence, for the reviewer to confirm. Blank answers come in as gaps.
+const fromSub=rec=>{const T={sub:rec.id,meta:{name:g(rec,'title'),req:[g(rec,'name'),g(rec,'unit')].filter(Boolean).join(', '),recv:rec.at,rev:'',bud:rec.bud||''},st:{},ev:{},pre:{}};
+ SC.forEach(s=>{T.pre[s.id]=1;const a=scAns(rec.v,s),e=g(rec,'e-'+s.id);
+  if(rec.sc[s.id]){T.st[s.id]=rec.sc[s.id];T.ev[s.id]=`Requester: ${a}.${e?' '+e:''}`}else{T.st[s.id]='unk';T.ev[s.id]='Not provided in the submission.'}});
+ RD.forEach(r=>{T.pre[r.id]=1;const a=rdAns(rec.v,r);if(rec.rd[r.id])T.ev[r.id]=a;else{T.st[r.id]='not';T.ev[r.id]=a?a+'. Incomplete in the submission.':'Not provided in the submission.'}});
  return T};
 let EVALS=loadJ(EVKEY,{});
 const sleep=SUBS.find(x=>x.id==='sample-sleep');
-if(sleep&&!EVALS['sample-sleep']){const t=fromSub(sleep);t.meta.rev='Jason Knavel';Object.assign(t.st,{loc:'met',work:'unclear',market:'met',money:'met',timing:'met',owner:'met',route:'met'});t.ev.work='Two RTs would be shared with Nursing. Staffing impact not confirmed.';EVALS['sample-sleep']=t}
+if(sleep&&!EVALS['sample-sleep']){const t=fromSub(sleep);t.meta.rev='Jason Knavel';Object.assign(t.st,{resp:'met',evid:'met',asset:'met',deliv:'unclear',yield:'met',route:'met'});t.ev.deliv='Two RTs would be shared with Nursing. Staffing impact not confirmed.';t.ev.route='A program change with space, staff and operations, not one purchase.';EVALS['sample-sleep']=t}
 let cur=null,S=null;
-const LBL={met:'Met',not:'Not met',unclear:'Unclear','':'Not answered'};
-const ALL=[...MC.map(m=>({id:m.id,t:'m',q:m.n})),...DV.map(q=>({id:q.id,t:'s',q:q.q})),...FT.map(q=>({id:q.id,t:'s',q:q.q}))];
-const kOf=(T,it)=>it.t==='m'?(T.mag[it.id]===undefined||T.mag[it.id]===null?'':T.mag[it.id]===2?'met':'not'):(T.st[it.id]||'');
-const cls=(T,it)=>it.t==='m'?(T.mag[it.id]===undefined||T.mag[it.id]===null?'':'m'+T.mag[it.id]):kOf(T,it);
-const magNow=T=>{const v=MC.map(m=>T.mag[m.id]).filter(x=>x!==undefined&&x!==null);return v.length?COL[Math.max(...v)]:null};
-const devNow=T=>{const met=DV.filter(q=>T.st[q.id]==='met').length;return met===DV.length?2:(T.st.owner==='met'?1:0)};
-const outcome=T=>{const mag=magNow(T),fs=Object.fromEntries(FT.map(q=>[q.id,T.st[q.id]||'']));
- const magDone=MC.every(m=>T.mag[m.id]!==undefined&&T.mag[m.id]!==null);
- if(fs.route==='not')return{k:'route',l:'Route to Capital or Position Review',w:'It is a stand-alone purchase or position, which those committees own.',nx:'We have passed it to the Capital or Position Review Committee, which will follow up with you.'};
- const nd=DV.filter(q=>T.st[q.id]==='not');
- if(nd.length)return{k:'return',l:'Return: needs development',w:'Missing: '+nd.map(q=>q.q.toLowerCase()).join(', ')+'.',nx:'Please come back once you can answer: '+nd.map(q=>q.q.toLowerCase()).join(', ')+'. RISE staff can help.'};
- if(mag!=='rise'&&magDone){
-  if(mag==='leader')return{k:'route',l:'Stays with the leader’s budget',w:'Every measure fits inside an existing budget or authority.',nx:'The leader who owns that budget can decide. Please work with your finance partner and unit leadership.'};
-  return{k:'route',l:'Route to operations',w:'No measure reaches the RISE column.',nx:'This is a small, ready idea that operations can act on without a RISE study.'}}
- if(fs.owner==='not')return{k:'return',l:'Return: needs a clear owner',w:'There is no executive sponsor or day-to-day contact.',nx:'Please name an executive sponsor and a day-to-day contact, then resubmit.'};
- if(fs.dup==='not')return{k:'return',l:'Return: overlaps existing work',w:'Similar work is already under way.',nx:'We will connect you with the team already working on this so the efforts can be combined.'};
- const unc=[...DV,...FT].filter(q=>T.st[q.id]==='unclear');
- if(unc.length)return{k:'info',l:'Ask for more information',w:`Unclear: ${unc.map(q=>q.q.toLowerCase()).join(', ')}.`,nx:'Please send the information on the items marked unclear so we can finish the evaluation.'};
- if(mag==='rise'&&DV.every(q=>T.st[q.id]==='met')&&FT.every(q=>T.st[q.id]==='met'))return{k:'study',l:'Study it',w:'Big enough, ready enough, with a clear owner.',nx:'RISE will contact you to start the full pitch. RISE staff and Finance can help you build it.'};
+const OPT={sc:[['met','Met'],['close','Close'],['not','Not met'],['unk','Unknown']],rd:[['met','Met'],['not','Not met'],['unclear','Unclear']]};
+const LBL={met:'Met',close:'Close',not:'Not met',unclear:'Unclear',unk:'Unknown','':'Not answered'};
+const ALL=[...SC.map(s=>({id:s.id,t:'sc',q:s.n})),...RD.map(r=>({id:r.id,t:'rd',q:r.n})),...FT.map(f=>({id:f.id,t:'ft',q:f.n}))];
+const kOf=(T,it)=>T.st[it.id]||'';
+const outcome=T=>{const s=scoreOf(T.st),need=CFG.scopeNeed,st=T.st,bud=T.meta.bud;
+ if(st.route==='not')return{k:'route',l:'Route to Capital or Position Review',w:'It is a stand-alone purchase or position, which those committees own.',nx:'We have passed it to the Capital or Position Review Committee, which will follow up with you.'};
+ if(!s.blank&&s.pts+s.open<need){const l=bud==='Yes'?'Redirect to the leader’s budget':bud==='No'?'Redirect to operations':'Redirect to budget or operations';
+  return{k:'route',l,w:`SCOPE ${rangeP(s)} of 5. RISE needs ${need}.`,nx:(bud==='Yes'?'It fits inside an existing budget, so the leader who owns that budget can decide.':'It is a good idea for existing management to take forward without a RISE study.')+' It will be listed in the not-pursued report to EMC.'}}
+ const nd=RD.filter(r=>st[r.id]==='not');
+ if(nd.length)return{k:'return',l:'Return for further development',w:'READY gaps: '+nd.map(r=>r.n).join(', ')+'.',nx:'Please come back once you have a preliminary answer on: '+nd.map(r=>`${r.n} (${r.bar.toLowerCase()})`).join('; ')+'. RISE staff can help.'};
+ if(st.dup==='not')return{k:'return',l:'Return: overlaps existing work',w:'Similar work is already under way.',nx:'We will connect you with the team already working on this so the efforts can be combined.'};
+ const unc=ALL.filter(it=>(st[it.id]==='unclear'||st[it.id]==='unk')&&!(it.t==='sc'&&s.pts>=need));
+ if(unc.length)return{k:'info',l:'Ask for more information',w:`Unclear or unknown: ${unc.map(i=>i.q).join(', ')}.`,nx:'Please send the information on the items marked unclear so we can finish the Hurdle 1 review.'};
+ if(s.pts>=need&&RD.every(r=>st[r.id]==='met')&&FT.every(f=>st[f.id]==='met'))return{k:'study',l:'Study it: clears Hurdle 1',w:`SCOPE ${fmtP(s.pts)} of 5 and READY 5 of 5.`,nx:'RISE will contact you to start the full pitch for Hurdle 2. RISE staff and Finance can help you build it.'};
  const ans=ALL.filter(it=>kOf(T,it)).length;
  return{k:'prog',l:'Keep going',w:`${ALL.length-ans} of ${ALL.length} items still to answer.`,nx:''}};
 const missingEv=T=>ALL.filter(it=>kOf(T,it)&&!(T.ev[it.id]||'').trim()).length;
-const finalOut=T=>{let o=outcome(T);const m=missingEv(T);if(o.k==='study'&&m)o={k:'prog',l:'Add evidence to finish',w:`Both bars are cleared, but ${m} ${m===1?'answer needs':'answers need'} evidence.`,nx:''};return o};
+const finalOut=T=>{let o=outcome(T);const m=missingEv(T);if(o.k==='study'&&m)o={k:'prog',l:'Add evidence to finish',w:`SCOPE and READY both clear, but ${m} ${m===1?'answer needs':'answers need'} evidence.`,nx:''};return o};
 const bdAdd=(d,n)=>{const r=new Date(d);while(n>0){r.setDate(r.getDate()+1);const w=r.getDay();if(w&&w<6)n--}return r};
 const bdLeft=(a,b)=>{let n=0;const r=new Date(a);r.setHours(0,0,0,0);const e=new Date(b);e.setHours(0,0,0,0);if(e<r)return -1;while(r<e){r.setDate(r.getDate()+1);const w=r.getDay();if(w&&w<6)n++}return n};
 const fmtD=iso=>iso?new Date(iso+'T00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):'';
@@ -1115,21 +1134,21 @@ const ibx=document.getElementById('inbox'),hd=document.getElementById('evhd'),sq
 const drawInbox=()=>{
  ibx.innerHTML=`<div class="ibh"><h2>Submissions</h2><span>${SUBS.length} received</span><button type="button" class="link" id="ev-blank">Evaluate a pitch that came in another way</button></div>`+(SUBS.length?SUBS.map(rec=>{const e=EVALS[rec.id];const o=e?finalOut(e):null;
   const st=!e?'<span class="tag">New</span>':o.k==='prog'?'<span class="tag grey">In progress</span>':`<span class="tag grey">${o.l}</span>`;
-  return `<button type="button" class="ibr" data-id="${esc(rec.id)}" aria-pressed="${cur===rec.id}"><span><b>${esc(g(rec,'title')||'Untitled')}</b><small>${esc(g(rec,'name'))}${g(rec,'org')?' · '+esc(g(rec,'org')):''} · ${fmtD(rec.at)}${rec.sample?' · sample':''}</small></span>${rec.zone?`<span class="zchip z-${rec.zone}" title="Where the form placed it">Self-placed: ${ZS[rec.zone]}</span>`:'<span></span>'}${st}</button>`}).join(''):'<p class="ibempty">No submissions yet.</p>')};
+  return `<button type="button" class="ibr" data-id="${esc(rec.id)}" aria-pressed="${cur===rec.id}"><span><b>${esc(g(rec,'title')||'Untitled')}</b><small>${esc(g(rec,'name'))}${g(rec,'org')?' · '+esc(g(rec,'org')):''} · ${fmtD(rec.at)}${rec.sample?' · sample':''}</small><small class="scs">SCOPE ${rangeP(scoreOf(rec.sc))} of 5 · READY ${rec.rdy} of 5</small></span>${rec.zone?`<span class="zchip z-${rec.zone}" title="Where the form placed it">Self-placed: ${ZS[rec.zone]}</span>`:'<span></span>'}${st}</button>`}).join(''):'<p class="ibempty">No submissions yet.</p>')};
 const drawHead=()=>{const rec=S.sub?SUBS.find(x=>x.id===S.sub):null;
  if(!rec){hd.innerHTML=`<h2>Evaluating: ${esc(S.meta.name||'a pitch from outside the form')}</h2><div class="tags"><span class="tag grey">No submission attached</span></div>`;return}
- const files=rec.files||[];
+ const files=rec.files||[];const dl=(l,a)=>`<dt>${l}</dt><dd class="${a?'':'none'}">${a?esc(a):'Not provided'}</dd>`;
  hd.innerHTML=`<h2>Evaluating: ${esc(g(rec,'title'))}</h2><div class="tags">${rec.sample?'<span class="tag open">Sample</span>':''}${rec.zone?`<span class="zchip z-${rec.zone}">Self-placed: ${ZS[rec.zone]}</span>`:''}<span class="tag grey">Submitted ${fmtD(rec.at)}</span></div>
- <details class="subd"><summary>Full submission</summary><dl class="sdl">${SL.map(([l,k])=>{const v=(rec.v[k]||[]).join(', ');return `<dt>${l}</dt><dd class="${v?'':'none'}">${v?esc(v):'Not provided'}</dd>`}).join('')}${MC.map(m=>{const e=g(rec,'e-'+m.id);const r=rec.r[m.id];const a=m.id==='cost'?(rec.r.one!==null||rec.r.ann!==null?`${usd(rec.r.one||0)} one-time, ${usd(rec.r.ann||0)} a year`:''):m.id==='rev'?(g(rec,'r-rev')?'$'+g(rec,'r-rev')+' over 5 years':''):(r===null||r===undefined?'':m.c[r]);return `<dt>${m.n}</dt><dd class="${a?'':'none'}">${a?esc(a):'Not provided'}${e?'\n'+esc(e):''}</dd>`}).join('')}<dt>Attachments</dt><dd class="${files.length?'':'none'}">${files.length?files.map(esc).join('\n'):'None'}</dd></dl></details>`};
-const seg=(name,cv,aria)=>`<div class="seg3" role="radiogroup" aria-label="${aria}">${[['met','Met'],['not','Not met'],['unclear','Unclear']].map(([v,l])=>`<label><input type="radio" name="${name}" value="${v}"${cv===v?' checked':''}><span>${l}</span></label>`).join('')}</div>`;
-const card=(n,q,body,id)=>`<div class="sq" data-id="${id}"><div class="sqh"><em>${n}</em><div><h3>${q.n||q.q}</h3><p>${q.ask||q.q}</p>${S.pre&&S.pre[id]?'<span class="tag grey fromsub">From submission</span>':''}</div><span class="spill" data-pill></span></div>${body}<label class="evl" for="ev-${id}">Evidence</label><textarea id="ev-${id}" data-ev="${id}" rows="2" placeholder="${q.look||'What in the submission supports this?'}"></textarea><p class="evwarn" data-warn></p></div>`;
-const build=()=>{let n=0,h='';
- h+=`<div class="sgrp"><h2>Bar 1: Big enough?</h2><span>Clears if any measure reaches the RISE column</span></div>`;
- MC.forEach((m,i)=>{n++;h+=card(n,m,mcol('mg-'+m.id,i,S.mag[m.id]??null,false),m.id)});
- h+=`<div class="sgrp"><h2>Bar 2: Ready enough?</h2><span>Clears when all five are met</span></div>`;
- DV.forEach(q=>{n++;h+=card(n,q,seg('st-'+q.id,S.st[q.id]||'',q.q),q.id)});
- h+=`<div class="sgrp"><h2>Owner and fit</h2></div>`;
- FT.forEach(q=>{n++;h+=card(n,q,seg('st-'+q.id,S.st[q.id]||'',q.q),q.id)});
+ <details class="subd"><summary>Full submission</summary><dl class="sdl">${SL.map(([l,k])=>dl(l,(rec.v[k]||[]).join(', '))).join('')}${SC.map(s=>{const a=scAns(rec.v,s),e=g(rec,'e-'+s.id);return dl(`SCOPE: ${s.n}`,[a,e].filter(Boolean).join('\n'))}).join('')}${RD.map(r=>dl(`READY: ${r.n}`,rdAns(rec.v,r))).join('')}<dt>Attachments</dt><dd class="${files.length?'':'none'}">${files.length?files.map(esc).join('\n'):'None'}</dd></dl></details>`};
+const seg=(name,cv,aria,opts)=>`<div class="seg3" role="radiogroup" aria-label="${aria}">${opts.map(([v,l])=>`<label><input type="radio" name="${name}" value="${v}"${cv===v?' checked':''}><span>${l}</span></label>`).join('')}</div>`;
+const card=(badge,q,line,body,id)=>`<div class="sq" data-id="${id}"><div class="sqh"><em>${badge}</em><div><h3>${q.n}</h3><p>${line}</p>${S.pre&&S.pre[id]?'<span class="tag grey fromsub">From submission</span>':''}</div><span class="spill" data-pill></span></div>${body}<label class="evl" for="ev-${id}">Evidence</label><textarea id="ev-${id}" data-ev="${id}" rows="2" placeholder="${q.look||'What in the submission supports this?'}"></textarea><p class="evwarn" data-warn></p></div>`;
+const build=()=>{let h='';
+ h+=`<div class="sgrp"><h2>SCOPE: big enough?</h2><span id="g-sc"></span></div><p class="ghint">Clearly meets at least ${CFG.scopeNeed} of 5. Close counts as half.</p>`;
+ SC.forEach(s=>{h+=card(s.L,s,`<b>Clears at:</b> ${s.bar}. <span class="mute">${s.why}.</span>`,seg('st-'+s.id,S.st[s.id]||'',s.n,OPT.sc),s.id)});
+ h+=`<div class="sgrp"><h2>READY: ready enough?</h2><span id="g-rd"></span></div><p class="ghint">A preliminary answer on all ${CFG.readyNeed}, not a full business plan.</p>`;
+ RD.forEach(r=>{h+=card(r.L,r,`<b>Needs:</b> ${r.bar}.`,seg('st-'+r.id,S.st[r.id]||'',r.n,OPT.rd),r.id)});
+ h+=`<div class="sgrp"><h2>Fit</h2></div>`;
+ FT.forEach((f,i)=>{h+=card(i+1,f,f.ask,seg('st-'+f.id,S.st[f.id]||'',f.n,OPT.rd),f.id)});
  sqs.innerHTML=h;
  Object.entries(S.meta).forEach(([k,v])=>{const el=document.querySelector(`[data-m="${k}"]`);if(el)el.value=v});
  sqs.querySelectorAll('[data-ev]').forEach(t=>t.value=S.ev[t.dataset.ev]||'');
@@ -1137,23 +1156,27 @@ const build=()=>{let n=0,h='';
 const ICON={study:'i-check',route:'i-fork',return:'i-x',info:'i-doc',prog:'i-target'};
 let noteText='';
 const upd=()=>{let missing=0;
- ALL.forEach(it=>{const c=sqs.querySelector(`.sq[data-id="${it.id}"]`);const k=kOf(S,it),cl=cls(S,it);c.className='sq'+(cl?' k-'+cl:'');const pill=c.querySelector('[data-pill]');pill.className='spill'+(cl?' k-'+cl:'');
-  pill.textContent=it.t==='m'?(k?COLN[S.mag[it.id]]:'Not answered'):LBL[k];
+ ALL.forEach(it=>{const c=sqs.querySelector(`.sq[data-id="${it.id}"]`);const k=kOf(S,it);c.className='sq'+(k?' k-'+k:'');const pill=c.querySelector('[data-pill]');pill.className='spill'+(k?' k-'+k:'');pill.textContent=LBL[k];
   const need=k&&!(S.ev[it.id]||'').trim();if(need)missing++;c.querySelector('[data-warn]').textContent=need?'Add the evidence behind this answer.':''});
- const o=finalOut(S);const ks=ALL.map(it=>cls(S,it)),ans=ks.filter(Boolean).length,mag=magNow(S),dev=devNow(S);
- const recv=S.meta.recv?new Date(S.meta.recv+'T00:00'):null;const due=recv?bdAdd(recv,5):null;const left=due?bdLeft(today,due):null;
+ const s=scoreOf(S.st),rdy=readyOf(S.st),o=finalOut(S);
+ document.getElementById('g-sc').innerHTML=`${rangeP(s)} of 5 ${s.pts>=CFG.scopeNeed?'<b class="ok">Clears</b>':s.pts+s.open<CFG.scopeNeed?'<b class="no">Below</b>':''}`;
+ document.getElementById('g-rd').innerHTML=`${rdy} of 5 ${rdy>=CFG.readyNeed?'<b class="ok">Clears</b>':RD.some(r=>S.st[r.id]==='not')?'<b class="no">Gaps</b>':''}`;
+ const ks=ALL.map(it=>kOf(S,it)),ans=ks.filter(Boolean).length;
+ const recv=S.meta.recv?new Date(S.meta.recv+'T00:00'):null;const due=recv?bdAdd(recv,CFG.slaDays):null;const left=due?bdLeft(today,due):null;
  const dueTxt=due?due.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}):'Set the submitted date';
  const leftTxt=due?(left<0?'overdue':left===0?'due today':`${left} business day${left===1?'':'s'} left`):'';
- const line=it=>{const k=kOf(S,it);const ev=(S.ev[it.id]||'').trim();return `- ${it.q}: ${it.t==='m'?(k?COLN[S.mag[it.id]]:'Not answered'):LBL[k]}${ev?`. ${ev}`:''}`};
- noteText=`RISE evaluation for ${S.meta.name||'this proposal'}: ${o.l}\n${S.meta.rev?`Reviewed by ${S.meta.rev}`:'Reviewed by RISE'}${recv?`, submitted ${recv.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}`:''}.\n\nBar 1, big enough: ${mag?COLN[COL.indexOf(mag)]:'not yet sized'}\n`+ALL.filter(i=>i.t==='m').map(line).join('\n')+`\n\nBar 2, ready enough\n`+DV.map(q=>line({id:q.id,t:'s',q:q.q})).join('\n')+`\n\nOwner and fit\n`+FT.map(q=>line({id:q.id,t:'s',q:q.q})).join('\n')+(o.nx?`\n\nNext step\n${o.nx}`:'');
+ const line=it=>{const k=kOf(S,it);const ev=(S.ev[it.id]||'').trim();return `- ${it.q}: ${LBL[k]}${ev?`. ${ev}`:''}`};
+ noteText=`RISE Hurdle 1 review for ${S.meta.name||'this proposal'}: ${o.l}\n${S.meta.rev?`Reviewed by ${S.meta.rev}`:'Reviewed by RISE'}${recv?`, submitted ${recv.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}`:''}.\n\nSCOPE: ${rangeP(s)} of 5 (needs ${CFG.scopeNeed})\n`+ALL.filter(i=>i.t==='sc').map(line).join('\n')+`\n\nREADY: ${rdy} of 5 (needs ${CFG.readyNeed})\n`+ALL.filter(i=>i.t==='rd').map(line).join('\n')+`\n\nFit\n`+ALL.filter(i=>i.t==='ft').map(line).join('\n')+(o.nx?`\n\nNext step\n${o.nx}`:'');
+ const any=SC.some(x=>S.st[x.id]&&S.st[x.id]!=='unk');
  sb.innerHTML=`<span class="slbl">Recommendation</span><div class="outc k-${o.k}"><svg class="ico"><use href="#${ICON[o.k]}"/></svg><span>${o.l}</span></div><p class="owhy">${esc(o.w)}</p>
- ${RM({mag,dev,sm:1,label:'Here'})}
+ <div class="scorebox"><div><span>SCOPE</span><b>${rangeP(s)}<small> / 5</small></b><em>needs ${CFG.scopeNeed}</em></div><div><span>READY</span><b>${rdy}<small> / 5</small></b><em>needs ${CFG.readyNeed}</em></div></div>
+ ${RM({pts:any?s.pts:null,rdy,bud:S.meta.bud,sm:1,label:'Here'})}
  <div class="pbar" style="grid-template-columns:repeat(${ALL.length},minmax(0,1fr))" aria-label="${ans} of ${ALL.length} answered">${ks.map(k=>`<i class="${k?'k-'+k:''}"></i>`).join('')}</div>
  <p class="pmeta"><span>${ans} of ${ALL.length} answered</span>${missing?`<span class="w">${missing} missing evidence</span>`:''}</p>
  <div class="due${left!==null&&left<1?' late':''}"><b>Answer due</b><strong>${dueTxt}</strong><span>${leftTxt}</span></div>
  <div class="dnhd"><b>Decision note</b><button type="button" class="btn sm" id="s-copy">Copy</button></div><pre class="dnote" id="s-note"></pre>`;
  document.getElementById('s-note').textContent=noteText;
- mb.innerHTML=`<span>${o.l}</span><span>${ans}/${ALL.length}${missing?` · ${missing} need evidence`:''}</span>`};
+ mb.innerHTML=`<span>${o.l}</span><span>SCOPE ${rangeP(s)} · READY ${rdy}${missing?` · ${missing} need evidence`:''}</span>`};
 const save=()=>{EVALS[cur]=S;saveJ(EVKEY,EVALS);drawInbox()};
 const select=id=>{cur=id;S=EVALS[id]||(id==='blank'?blank():fromSub(SUBS.find(x=>x.id===id)));drawInbox();build()};
 const evEl=document.querySelector('[data-tab=evaluate]');
@@ -1161,7 +1184,6 @@ const onIn=e=>{const t=e.target;
  if(t.dataset.m)S.meta[t.dataset.m]=t.value;
  else if(t.dataset.ev)S.ev[t.dataset.ev]=t.value;
  else if(t.name&&t.name.startsWith('st-'))S.st[t.name.slice(3)]=t.value;
- else if(t.name&&t.name.startsWith('mg-'))S.mag[t.name.slice(3)]=+t.value;
  else return;save();upd()};
 evEl.addEventListener('input',onIn);evEl.addEventListener('change',onIn);
 ibx.addEventListener('click',e=>{if(e.target.id==='ev-blank'){select('blank');document.getElementById('s-name').focus();return}const r=e.target.closest('.ibr');if(r){select(r.dataset.id);hd.scrollIntoView({block:'start'});scrollBy(0,-130)}});

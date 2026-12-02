@@ -3,7 +3,7 @@
 Handoff for building the RISE companion app in a GitHub repo. The working mockup is `rise-app-mockup.html` (one self-contained file). Treat it as the source of truth for layout, copy, and interaction. This doc explains what it does, what's mocked, and what a real build needs.
 
 **Owner:** Tyler Hill (Health Sciences Strategy), for Jason Knavel (RISE chair)
-**Status:** Clickable mockup, Dec 2, 2026. All data is local to one browser.
+**Status:** Clickable mockup, Dec 2, 2026. All data is local to one browser. Hurdle 1 rebuilt around SCOPE and READY from Strategy's "Clearing hurdle 1" proposal.
 
 ---
 
@@ -33,10 +33,10 @@ The app has two audiences:
 Hash-routed single page: `#about`, `#flow`, `#hurdles`, `#submit`, `#evaluate`.
 
 ### 3.1 What is RISE? (`#about`) — requester-facing
-- Hero: full name as H1, a three-sentence summary, two buttons ("Submit a proposal", "See how review works"). Warm cream band with pale mountain-ridge background.
+- Hero: full name as H1 (no summary paragraph), two buttons ("Submit a proposal", "See how review works"). Warm cream band with pale mountain-ridge background.
 - FAQ accordion with "Expand all", in two groups:
   - **About RISE:** What proposals does RISE review? (shows the RISE matrix + mission chips) · Who is on RISE? (team avatars by tier) · Who is responsible for RISE's outcomes? (numbered ownership list) · How are RISE proposals reviewed? (3 hurdle icons + six criteria) · Why is RISE necessary? (big figures: 9 yrs, 4 sites, Many → 1)
-  - **For requesters:** Does my request need to go through RISE? (two bars + owner) · How does RISE decide if an idea is big enough? (table: measure / question / level that is big enough for RISE) · What if my idea isn't ready yet? (5 development levels) · What do I need to submit? · How long until I hear back? · Who helps me build the case? · What if my request can't wait for the annual cycle? · What happens if my proposal isn't pursued? · How does RISE work with the Capital and Position Review Committees? · Will I see my proposal's score? (**lorem ipsum, answer pending**) · Is my proposal kept confidential? (**lorem ipsum, answer pending**)
+  - **For requesters:** Does my request need to go through RISE? (two bars + owner) · How does RISE decide if an idea is big enough? (SCOPE table: dimension / candidate hurdle / why) · What if my idea isn’t ready yet? (the five READY domains) · What do I need to submit? · How long until I hear back? · Who helps me build the case? · What if my request can't wait for the annual cycle? · What happens if my proposal isn't pursued? · How does RISE work with the Capital and Position Review Committees? · Will I see my proposal's score? (**lorem ipsum, answer pending**) · Is my proposal kept confidential? (**lorem ipsum, answer pending**)
 
 ### 3.2 How does the flow work? (`#flow`)
 - The hurdle track image, full width (scrolls sideways on phones instead of shrinking).
@@ -52,28 +52,28 @@ Hash-routed single page: `#about`, `#flow`, `#hurdles`, `#submit`, `#evaluate`.
 - "What it takes to clear each hurdle": 3 cards, each with a "To clear it" sentence and an expandable checklist. Hurdle 1 links to the evaluation tab.
 - Six scoring criteria tiles (weights TBD).
 
-**Real pipeline data (as of Nov 20, 2026):** Bridge Clinic (Idaho), full study, re-study scoping · Transplant APCs, full study, scoping · PACE clinic, intake, queued.
+**Real pipeline data (from the "current radar" slide, Dec 2026):** Hurdle 1 review: PACE clinic, Redwood / pop-health consolidation, New downtown building / space use, PSN hub · Hurdle 2: Bridge Clinic (sent back for remediation) · Full study: Hepatology APCs (review fit now; first pass scores SCOPE 1 of 5).
 
 ### 3.4 Submit a proposal (`#submit`) — requester-facing
-Five-step form with a progress bar. Requesters **never see scoring, zones, or column labels** (Stays with leader / Operations / RISE). They pick options and explain how they know.
+Five-step form with a progress bar. Requesters **never see thresholds, scores or zones**. They answer questions and explain how they know.
 
-1. **Owner:** name*, email*, title, executive sponsor*, day-to-day contact
-2. **The idea:** organization* (dropdown), department, idea name*, mission* (multi-select), problem and who it serves*, system priority
-3. **Size:** the six magnitude measures (see §4). Cost and revenue are number fields; the other four are plain option cards. Each has an optional "How do you know?" box.
-4. **Readiness:** location, workforce plan, target market and demand, timing (all optional, with a neutral "Still blank" note); optional 5-year model, endorsement, risks and alternatives; file attachments (drag and drop)
+1. **Owner** (READY: Responsibility): name*, email*, title, project owner (blank = submitter), executive sponsor*
+2. **The idea:** organization* (dropdown), department, idea name*, mission* (multi-select), problem and who it serves*, timing
+3. **SCOPE:** the five dimensions (see §4.1). Capital and People are number fields; Strategic, Organizational and Eminence are option cards. Capital also asks whether it fits an existing leader's budget or signing authority (used only to route small ideas). Each has an optional "How do you know?" box.
+4. **READY:** Responsibility (read back from step 1), Evidence, Assets, Delivery (text), Yield (operating cost per year, revenue or margin per year, other outcomes). Blank answers get a neutral "Still blank" note. Optional endorsement and file attachments.
 5. **Review and submit:** answer summary with Edit links, "Still blank" callout, confirmation checkbox
 
 On submit the record is saved and the user sees a confirmation (5 business days to hear back). Drafts autosave.
 
-### 3.5 Submission evaluation (`#evaluate`) — RISE team only
+### 3.5 Submission evaluation (`#evaluate`) — RISE team only (Hurdle 1)
 Page title: **Project Submission Evaluation**.
-- **Inbox:** every submission with title, submitter, org, date, its computed "Self-placed" zone, and status (New / In progress / outcome).
-- Selecting one opens the **evaluation worksheet**, prefilled from the submission:
-  - **Bar 1: Big enough?** six measures as Leader / Operations / RISE cards (prefilled with the requester's answers), each with evidence (prefilled with the figures and the requester's "how do you know")
-  - **Bar 2: Ready enough?** Location, Workforce, Target market, Rough cost and revenue, Timing: Met / Not met / Unclear, with evidence prefilled from the submission. Blank answers come in as "Not met: not provided in the submission."
-  - **Owner and fit:** Clear owner (prefilled), Not already under way, Belongs with RISE
-  - Prefilled cards are tagged "From submission"
-- **Sticky side panel:** recommendation, small matrix with a dot, progress bar, answer due date (submitted + 5 business days), and a copyable decision note.
+- **Inbox:** every submission with title, submitter, org, date, its SCOPE score (a range when answers are missing) and READY count, its computed "Self-placed" zone, and status.
+- Selecting one opens the **worksheet**, prefilled from the submission:
+  - **SCOPE: big enough?** five cards, each Met / Close / Not met / Unknown, prefilled from the requester's answers, with the candidate hurdle and rationale shown. Live score in the header.
+  - **READY: ready enough?** five cards, Met / Not met / Unclear. The requester's answer comes in as evidence for the reviewer to confirm; blank answers come in as "Not met: not provided in the submission."
+  - **Fit:** Not already under way, Belongs with RISE
+  - Meta fields include "Fits an existing budget?", which decides budget vs. operations when a small idea is redirected
+- **Sticky side panel:** recommendation, SCOPE and READY scores, small matrix with a dot, progress bar, answer due date (submitted + 5 business days), and a copyable decision note.
 - "Full submission" expander shows every original answer.
 - "Evaluate a pitch that came in another way" opens a blank worksheet.
 
@@ -81,56 +81,51 @@ Page title: **Project Submission Evaluation**.
 
 ## 4. Scoring logic
 
-### 4.1 Magnitude (Bar 1): six measures, three levels
-Draft thresholds from Tyler's slides. **Illustrative, not final.**
+All thresholds are Strategy's candidate hurdles, **not final**. They live in `CFG`, `SC` and `RD` at the top of the script.
 
-| Measure | Question | Stays with leader (0) | Operations (1) | RISE (2) |
-|---|---|---|---|---|
-| Total cost | Capital + 5-year operating | Within existing budget or authority | Under $1M, no new site | $1M+, or any new site |
-| Revenue or margin | 5-year, gained or protected | Under $500K | $500K to $2M | Over $2M |
-| Reach | People touched | One unit or clinic | One department | Several departments or a new population |
-| Service lines and missions | Lines/missions crossed | One service line | One line, cross-functional | 2+ service lines or missions |
-| Population outcomes | Access or health change | No measurable change | Local quality metric moves | Measurable access or health gain |
-| Reversibility | How hard to undo | Easy to stop | Stoppable within a year | Locks in a lease, capital or hires |
+### 4.1 SCOPE: five dimensions, needs 3 of 5
 
-- **Cost** is computed: `total = one_time + 5 × annual_operating`. Level 2 if `new_site == Yes` or `total ≥ $1M`; else level 0 if `fits_existing_budget == Yes`; else level 1.
-- **Revenue:** >$2M → 2; ≥$500K → 1; else 0.
-- **Magnitude = the highest level any measure reaches** (not a sum). Maps to `leader | ops | rise`.
+| Dimension | What it measures | Candidate hurdle | Rationale |
+|---|---|---|---|
+| **S**trategic | Strategic priorities or market position | Advances 3+ strategy pillars | Advance system priorities and competitive advantage |
+| **C**apital | Initial financial investment | > $3M | Average approved new budget initiative in 2025 was $2.5M |
+| **O**rganizational | Service or care lines involved | > 1.5 service / care lines | Extends beyond a single department's operating or budget scope |
+| **P**eople | Patients or lives affected (per year) | > 2,000 people | System needs to add ~24,000 committed patients annually |
+| **E**minence | Reputation and societal contribution | Compelling regional or national impact | National recognition, scientific distinction or community benefit |
 
-### 4.2 Development (Bar 2): levels 0 to 4
-- 0 Shower thought: idea only
-- 1 Framed: name + sponsor + problem
-- 2 Scoped: + location, workforce, market, timing, and a cost figure → **enters RISE at Hurdle 1**
-- 3 Modeled: + 5-year model = Yes, endorsement = Yes, risks filled → Hurdle 2
-- 4 Fully baked: studied and ranked → Hurdle 3, SLT/EMC (never reached at intake)
+- Each dimension is **Met (1)**, **Close (½)**, **Not met (0)** or **Unknown**. SCOPE clears at **3 points**.
+- Auto-scoring from the form: Strategic met at "Three or more"; Organizational met at "Two or more", close at "One, with real support from a second" (the 1.5 case); Eminence met at "Regional or national"; Capital and People met above the threshold, close at 75%+ of it (`CFG.closeAt`).
+- With unknowns, the score shows as a range (e.g. 2–4), as in the deck.
 
-### 4.3 Matrix zones (x = magnitude, y = development)
-Coordinates in % of the plot:
-- **Not ready yet:** x 0–100, y 0–30 (full bottom band). Returned with what's missing.
-- **Budget decisions:** x 0–22, y 30–100. Leader with the budget decides.
-- **Operations:** x 22–50, y 30–100. Small, ready ideas.
-- **RISE:** x 50–100, y 30–82.
-- **SLT / EMC:** x 50–100, y 82–100.
+### 4.2 READY: five domains, needs 5 of 5
+| Domain | Candidate hurdle |
+|---|---|
+| **R**esponsibility | Identified project owner and executive sponsor |
+| **E**vidence | Preliminary evidence of unmet need or opportunity |
+| **A**ssets | Identified location and preliminary infrastructure requirements |
+| **D**elivery | Defined service model and preliminary staffing requirements |
+| **Y**ield | Preliminary estimates of costs, benefits and outcomes |
 
+A preliminary answer, not a full business plan. At intake a domain counts if the field is filled; Yield needs a cost figure (capital or operating) and a benefit (revenue/margin or outcomes).
+
+### 4.3 Matrix zones (x = SCOPE, y = READY)
 ```
-zoneOf(mag, dev) =
-  !mag        → null
-  dev < 2     → 'nr'    (Not ready)
-  mag=leader  → 'bud'
-  mag=ops     → 'ops'
-  dev >= 4    → 'emc'
-  else        → 'rise'
+zoneOf(pts, ready, fitsBudget) =
+  ready < 5        → 'nr'   Needs development (returned with guidance)
+  pts >= 3         → 'rise' RISE
+  fitsBudget = Yes → 'bud'  Budget decisions
+  else             → 'ops'  Operations
 ```
+SLT / EMC (top of the RISE column) is reached only after study, never at intake.
 
-### 4.4 Evaluation recommendation (in order)
+### 4.4 Hurdle 1 recommendation (in order)
 1. Belongs with RISE = Not met → **Route to Capital or Position Review**
-2. Any Bar 2 item Not met → **Return: needs development** (lists what's missing)
-3. Magnitude not RISE and all six measures answered → **Stays with the leader's budget** or **Route to operations**
-4. Clear owner = Not met → **Return: needs a clear owner**
-5. Not already under way = Not met → **Return: overlaps existing work**
-6. Any Unclear → **Ask for more information**
-7. Magnitude = RISE, all Bar 2 met, all fit items met → **Study it**. If any answered item lacks evidence, show **Add evidence to finish** instead.
-8. Otherwise → **Keep going**
+2. All SCOPE answered and even the best case is under 3 → **Redirect to the leader's budget** or **operations** (by the budget answer)
+3. Any READY domain Not met → **Return for further development** (lists the gaps)
+4. Not already under way = Not met → **Return: overlaps existing work**
+5. Any Unclear / Unknown (SCOPE unknowns ignored once SCOPE already clears) → **Ask for more information**
+6. SCOPE ≥ 3, READY 5 of 5, fit met → **Study it: clears Hurdle 1**. If any answered item lacks evidence, **Add evidence to finish** instead.
+7. Otherwise → **Keep going**
 
 Every answered item requires evidence; the UI flags missing evidence.
 
@@ -142,9 +137,9 @@ Stored in `localStorage`, which is the main thing a real build must replace.
 
 | Key | Contents |
 |---|---|
-| `rise-submissions` | Array of submission records |
-| `rise-evals` | Object keyed by submission id → evaluation state |
-| `rise-proposal-draft-v2` | The requester's in-progress form |
+| `rise-submissions-v2` | Array of submission records |
+| `rise-evals-v2` | Object keyed by submission id → evaluation state |
+| `rise-proposal-draft-v3` | The requester's in-progress form |
 
 The in-page event `rise-sub` fires on submit so the evaluation inbox selects the new record.
 
@@ -153,18 +148,15 @@ The in-page event `rise-sub` fires on submit so the evaluation inbox selects the
 {
   "id": "S1764690000000",
   "at": "2026-12-02",
-  "v": { "name": ["..."], "email": ["..."], "sponsor": ["..."], "contact": ["..."],
-         "org": ["..."], "unit": ["..."], "title": ["..."], "mission": ["Clinical"],
-         "problem": ["..."], "priority": ["..."],
-         "c-one": ["400,000"], "c-ann": ["650,000"], "c-site": ["No"], "c-bud": ["No"],
-         "r-rev": ["1,500,000"], "m-reach": ["2"], "m-lines": ["1"], "m-outc": [], "m-undo": ["2"],
-         "e-cost": ["how they know"], "e-rev": [], "e-reach": [], "e-lines": [], "e-outc": [], "e-undo": [],
-         "loc": ["..."], "work": ["..."], "market": ["..."], "timing": ["..."],
-         "model": ["Yes|In progress|No"], "endorse": ["Yes, endorsed|In progress|Not yet"], "risks": ["..."] },
-  "r": { "cost": 2, "rev": 1, "reach": 2, "lines": 1, "outc": null, "undo": 2,
-         "tot": 3650000, "one": 400000, "ann": 650000 },
-  "dev": 2,
-  "zone": "rise",
+  "v": { "name": ["..."], "email": ["..."], "role": ["..."], "owner": ["..."], "sponsor": ["..."],
+         "org": ["..."], "unit": ["..."], "title": ["..."], "mission": ["Clinical"], "problem": ["..."], "timing": ["..."],
+         "sc-strat": ["2"], "sc-cap": ["3,400,000"], "c-bud": ["No"], "sc-org": ["1"], "sc-ppl": ["2,600"], "sc-emi": ["1"],
+         "e-strat": ["how they know"], "e-cap": [], "e-org": [], "e-ppl": [], "e-emi": [],
+         "r-evid": ["..."], "r-asset": ["..."], "r-deliv": ["..."], "y-ann": ["650,000"], "y-rev": ["1,100,000"], "y-out": ["..."],
+         "endorse": ["Yes, endorsed|In progress|Not yet"] },
+  "sc": { "strat": "met", "cap": "met", "org": "close", "ppl": "met", "emi": "not" },
+  "rd": { "resp": "met", "evid": "met", "asset": "met", "deliv": "met", "yield": "met" },
+  "bud": "No", "pts": 3.5, "rdy": 5, "zone": "rise",
   "files": ["Sleep lab pitch.pdf"]
 }
 ```
@@ -174,14 +166,15 @@ The in-page event `rise-sub` fires on submit so the evaluation inbox selects the
 ```json
 {
   "sub": "S1764690000000",
-  "meta": { "name": "", "req": "", "recv": "2026-12-02", "rev": "Jason Knavel" },
-  "mag": { "cost": 2, "rev": 1, "reach": 2, "lines": 1, "undo": 2 },
-  "st":  { "loc": "met", "work": "unclear", "market": "met", "money": "met", "timing": "met",
-           "owner": "met", "dup": "", "route": "met" },
+  "meta": { "name": "", "req": "", "recv": "2026-12-02", "rev": "Jason Knavel", "bud": "No" },
+  "st":  { "strat": "met", "cap": "met", "org": "close", "ppl": "met", "emi": "not",
+           "resp": "met", "evid": "met", "asset": "met", "deliv": "unclear", "yield": "met",
+           "dup": "", "route": "met" },
   "ev":  { "<item id>": "evidence text" },
   "pre": { "<item id>": 1 }
 }
 ```
+SCOPE states: `met | close | not | unk`. READY and fit states: `met | not | unclear`. `""` = not answered.
 
 **Pipeline proposals** (lane board) are hardcoded in `real[]` and `sample[]`: `{n, m (mission), s (stage 0–5), st (status text), k ('' | 'q' queued | 'x' not pursued), what, where, next}`.
 
@@ -233,10 +226,10 @@ Light mode only. Matched to healthcare.utah.edu.
 - **D7 / D8** docket criteria and who approves the docket
 - **D12** criteria weights and the Hurdle 2 pass standard
 - **D14** outcome tracking
-- Magnitude thresholds (all of §4.1): flat numbers vs. tied to signing authority
+- SCOPE and READY candidate hurdles (§4.1, §4.2), including the list of strategy pillars Strategic counts against
+- Whether "Close" earns half credit, and the 75% band for Capital and People
 - Who owns the Operations zone
 - Big but half-baked ideas: return or coach?
-- Highest-level vs. weighted scoring for magnitude
 - Can requesters see their scores? Confidentiality? (both FAQ answers are lorem ipsum)
 - Whether a reviewer can override a single "Not met" with a stated reason
 
@@ -245,5 +238,5 @@ Light mode only. Matched to healthcare.utah.edu.
 ## 9. Sample data in the mockup
 
 Fictional and labeled "sample" in the UI. Remove before launch.
-- Submissions: Sleep medicine expansion (lands in RISE, partly evaluated), Interprofessional simulation center (not ready), Extended evening hours (operations)
+- Submissions: Sleep medicine expansion (RISE, SCOPE 3.5, partly evaluated), Interprofessional simulation center (needs development: Delivery and Yield blank), Extended evening hours (budget decision)
 - Pipeline preview: Sleep medicine expansion, Simulation center, Cardio-oncology recruit, Outreach partnership (not pursued)
